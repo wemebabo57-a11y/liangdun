@@ -4,7 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
     <title>量盾工具站 · 轻量实用工具集</title>
+    <meta name="description" content="量盾工具站：轻量实用的在线工具集，本地运行、无广告。">
+    <link rel="canonical" href="https://liangdun.top/tools.html">
+    <meta name="theme-color" content="#2563eb">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="量盾安全软件">
+    <meta property="og:title" content="量盾工具站 · 轻量实用工具集">
+    <meta property="og:description" content="量盾工具站：轻量实用的在线工具集，本地运行、无广告。">
+    <meta property="og:url" content="https://liangdun.top/tools.html">
+    <meta property="og:image" content="https://liangdun.top/favicon.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="量盾工具站 · 轻量实用工具集">
+    <meta name="twitter:description" content="量盾工具站：轻量实用的在线工具集，本地运行、无广告。">
     <link rel="icon" href="/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://cdn.tailwindcss.com">
     </script>
     <script src="https://unpkg.com/lucide@latest">
@@ -386,6 +402,8 @@
             }
         }
     </style>
+    <style>html { scroll-padding-top: 72px; }</style>
+    <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body class="bg-white font-sans text-slate-800">
 
@@ -396,7 +414,7 @@
     <header class="fixed top-0 left-0 right-0 z-[var(--z-header)] bg-white/85 backdrop-blur-xl border-b border-slate-100/80">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <a href="#" class="flex items-center gap-2 sm:gap-3 group">
-                <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾安全软件" width="32" height="32" class="w-8 h-8 rounded-lg flex-shrink-0 object-contain">
+                <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾安全软件" width="32" height="32" class="w-8 h-8 rounded-lg flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-base font-semibold text-slate-900 tracking-tight">量盾工具站</span>
             </a>
             <nav class="hidden md:flex items-center gap-6 lg:gap-8">
@@ -420,7 +438,7 @@
                 <div class="text-center fade-in">
                     <div class="flex items-center justify-center gap-3 mb-6">
                         <div class="logo-glow inline-block">
-                            <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾工具站" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl shadow-lg shadow-brand-500/20 object-contain relative z-10">
+                            <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾工具站" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl shadow-lg shadow-brand-500/20 object-contain relative z-10" decoding="async">
                         </div>
                     </div>
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight leading-tight mb-4">
@@ -527,7 +545,7 @@
                     <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 scroll-reveal">
                         <div class="flex items-center justify-between mb-4">
                             <div class="icon-box w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center overflow-hidden">
-                                <img src="https://1850287558.v.123pan.cn/1850287558/53933225" alt="网络诊断仪" width="40" height="40" loading="lazy" class="w-10 h-10 rounded-lg object-contain">
+                                <img src="https://1850287558.v.123pan.cn/1850287558/53933225" alt="网络诊断仪" width="40" height="40" loading="lazy" class="w-10 h-10 rounded-lg object-contain" decoding="async">
                             </div>
                             <span class="text-[10px] font-mono text-slate-300 tabular-nums">v1.0</span>
                         </div>
@@ -618,7 +636,7 @@
                 <div class="max-w-3xl mx-auto scroll-reveal">
                     <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 text-center">
                         <div class="flex justify-center mb-5">
-                            <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾工具站" width="64" height="64" loading="lazy" class="w-16 h-16 rounded-xl shadow-md object-contain">
+                            <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾工具站" width="64" height="64" loading="lazy" class="w-16 h-16 rounded-xl shadow-md object-contain" decoding="async">
                         </div>
                         <div class="space-y-4 text-sm text-slate-500 leading-relaxed">
                             <p>
@@ -726,6 +744,14 @@
     </button>
 
     <script>
+        /* 兜底：不支持 IntersectionObserver 的旧浏览器，内容直接显示，避免 scroll-reveal 元素一直透明 */
+        if (!('IntersectionObserver' in window)) {
+            window.IntersectionObserver = function () {};
+            window.IntersectionObserver.prototype.observe = function (el) { el.classList.add('visible'); };
+            window.IntersectionObserver.prototype.unobserve = function () {};
+            window.IntersectionObserver.prototype.disconnect = function () {};
+        }
+
         // Toast 通知系统
         function showToast(message, iconName) {
             const container = document.getElementById('toastContainer');
@@ -741,7 +767,7 @@
             toast.appendChild(msgSpan);
             container.appendChild(toast);
             // 渲染图标
-            lucide.createIcons();
+            if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
             setTimeout(() => {
                 toast.classList.add('toast-out');
                 setTimeout(() => toast.remove(), 250);
@@ -749,7 +775,7 @@
         }
 
         // 初始化所有lucide图标
-        lucide.createIcons();
+        if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
 
         // 滚动触发动画
         const observer = new IntersectionObserver((entries) => {

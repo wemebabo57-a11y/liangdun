@@ -3,7 +3,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
     <title>下载中心 · 量盾安全软件</title>
+    <meta name="description" content="下载量盾安全中心 6.4 正式版（附 SHA-256 校验码），另有量盾安全浏览器、量盾手机版与历史版本下载。">
+    <link rel="canonical" href="https://liangdun.top/download.html">
+    <meta name="theme-color" content="#171717">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="量盾安全软件">
+    <meta property="og:title" content="下载中心 · 量盾安全软件">
+    <meta property="og:description" content="下载量盾安全中心 6.4 正式版（附 SHA-256 校验码），另有量盾安全浏览器、量盾手机版与历史版本下载。">
+    <meta property="og:url" content="https://liangdun.top/download.html">
+    <meta property="og:image" content="https://liangdun.top/favicon.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="下载中心 · 量盾安全软件">
+    <meta name="twitter:description" content="下载量盾安全中心 6.4 正式版（附 SHA-256 校验码），另有量盾安全浏览器、量盾手机版与历史版本下载。">
     <link rel="icon" href="/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://pan.kslinmeng.cn">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
@@ -176,6 +191,8 @@
         }
     </style>
     <base target="_blank">
+    <style>html { scroll-padding-top: 72px; }</style>
+    <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
     <div class="scroll-progress" id="scrollProgress"></div>
@@ -183,7 +200,7 @@
     <header class="fixed top-0 left-0 right-0 z-[var(--z-header)] bg-white/90 backdrop-blur-md border-b border-neutral-200">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
             <a href="/index.html" class="flex items-center gap-2.5 kbd-focus rounded" target="_self">
-                <img src="https://pan.kslinmeng.cn/view.php/a969af51b121abb0b57963fbed808ce5.png" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain">
+                <img src="https://pan.kslinmeng.cn/view.php/a969af51b121abb0b57963fbed808ce5.png" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-sm font-semibold text-neutral-900">量盾安全软件</span>
             </a>
             <nav class="hidden md:flex items-center gap-6">
@@ -683,7 +700,15 @@
     </div>
 
     <script>
-        lucide.createIcons();
+        /* 兜底：不支持 IntersectionObserver 的旧浏览器，内容直接显示，避免 scroll-reveal 元素一直透明 */
+        if (!('IntersectionObserver' in window)) {
+            window.IntersectionObserver = function () {};
+            window.IntersectionObserver.prototype.observe = function (el) { el.classList.add('visible'); };
+            window.IntersectionObserver.prototype.unobserve = function () {};
+            window.IntersectionObserver.prototype.disconnect = function () {};
+        }
+
+        if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) entry.target.classList.add('visible');
@@ -723,14 +748,14 @@
                 mobileMenu.classList.toggle('hidden', !isHidden);
                 this.setAttribute('aria-expanded', String(isHidden));
                 this.querySelector('i[data-lucide]').setAttribute('data-lucide', isHidden ? 'x' : 'menu');
-                lucide.createIcons();
+                if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
             });
             mobileMenu.querySelectorAll('a').forEach(a => {
                 a.addEventListener('click', () => {
                     mobileMenu.classList.add('hidden');
                     mobileMenuToggle.setAttribute('aria-expanded', 'false');
                     mobileMenuToggle.querySelector('i[data-lucide]').setAttribute('data-lucide', 'menu');
-                    lucide.createIcons();
+                    if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
                 });
             });
         }

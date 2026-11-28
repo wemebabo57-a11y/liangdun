@@ -1,0 +1,307 @@
+/* ==========================================================================
+   量盾 · 全站通用层 assets/ui.css
+   作用：6.5 公告条、固定导航的层叠偏移、焦点可见性、细节统一
+   说明：各页仍以内联 <style> 为主，这里只补「跨页一致」与「必须覆盖」的部分
+   ========================================================================== */
+
+:root {
+    --header-h: 3.5rem;
+    --announce-h: 2.5rem;
+    --ink: #171717;
+    --ink-soft: #525252;
+    --ink-muted: #737373;
+    --line: #e5e5e5;
+    --paper-soft: #fafafa;
+    --font-ui: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+@media (max-width: 640px) {
+    :root { --announce-h: 3.25rem; }
+}
+
+html {
+    scroll-behavior: smooth;
+    /* 公告条在滚动时会自动收起，因此锚点只让开导航栏 */
+    -webkit-text-size-adjust: 100%;
+}
+html,
+html.announce-dismissed {
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+}
+
+/* 统一 UI 字体（覆盖 Tailwind 的 .font-sans 与旧 Inter） */
+html body,
+html body.font-sans {
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 键盘焦点始终可见 */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+.announce a:focus-visible,
+.announce button:focus-visible {
+    outline-color: #ffffff;
+}
+
+/* 跳到主内容（仅键盘聚焦时出现） */
+.skip-link {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 100;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: var(--ink);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transform: translateY(-180%);
+    transition: transform 0.18s ease;
+}
+.skip-link:focus {
+    transform: translateY(0);
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
+/* —— 顶部公告条 —— */
+.announce {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--announce-h);
+    z-index: 51;
+    background: var(--ink);
+    color: #f5f5f5;
+    transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+    will-change: transform;
+}
+.announce.is-closing {
+    transform: translateY(-100%);
+    opacity: 0;
+}
+html.announce-scrolled .announce {
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+}
+html.announce-dismissed .announce {
+    display: none;
+}
+
+.announce__inner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 0 6px 0 16px;
+    font-size: 12.5px;
+    line-height: 1.35;
+}
+
+.announce__label {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-width: 0;
+    text-align: center;
+    color: inherit;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.announce__badge {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    height: 20px;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: #ffffff;
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+.announce__text {
+    display: -webkit-box;
+    min-width: 0;
+    overflow: hidden;
+    color: #d4d4d4;
+    font-weight: 500;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+.announce__text b {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.announce__cta {
+    display: none;
+}
+
+.announce__close {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #a3a3a3;
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+.announce__close:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.announce__icon {
+    display: block;
+    width: 14px;
+    height: 14px;
+}
+
+@media (min-width: 768px) {
+    .announce__inner {
+        gap: 14px;
+        padding: 0 9px 0 24px;
+    }
+    .announce__label {
+        justify-content: flex-start;
+        gap: 10px;
+        text-align: left;
+    }
+    .announce__text {
+        display: block;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        -webkit-line-clamp: 1;
+    }
+    .announce__cta {
+        display: inline-flex;
+        flex: none;
+        align-items: center;
+        gap: 4px;
+        padding: 4px 8px;
+        border-radius: 6px;
+        color: #fafafa;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.15s ease;
+    }
+    .announce__label:hover .announce__cta {
+        background: rgba(255, 255, 255, 0.12);
+    }
+    .announce__cta .announce__icon {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+/* —— 固定导航 / 进度条 / 主内容的层叠偏移 ——
+   用 !important 是因为各页 header 带 Tailwind 的 .top-0、main 带 .pt-14，
+   工具类优先级高于本文件的选择器，这里必须强制覆盖 */
+body > header {
+    top: var(--announce-h) !important;
+    transition: top 0.28s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.25s ease,
+                background-color 0.25s ease;
+}
+body > header.is-scrolled {
+    box-shadow: 0 10px 26px -18px rgba(23, 23, 23, 0.5);
+}
+
+#mobileMenu {
+    top: calc(var(--announce-h) + var(--header-h)) !important;
+    max-height: calc(100vh - var(--header-h) - var(--announce-h));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.scroll-progress {
+    top: var(--announce-h) !important;
+}
+
+body > main {
+    padding-top: calc(var(--announce-h) + var(--header-h)) !important;
+}
+
+/* 公告条收起 / 被关闭后，导航回落到顶部 */
+html.announce-scrolled body > header,
+html.announce-dismissed body > header {
+    top: 0 !important;
+}
+html.announce-scrolled #mobileMenu,
+html.announce-dismissed #mobileMenu {
+    top: var(--header-h) !important;
+    max-height: calc(100vh - var(--header-h));
+}
+html.announce-scrolled .scroll-progress,
+html.announce-dismissed .scroll-progress {
+    top: 0 !important;
+}
+html.announce-dismissed body > main {
+    padding-top: var(--header-h) !important;
+}
+
+/* —— 移动菜单 —— */
+#mobileMenu:not(.hidden) {
+    animation: ld-menu-in 0.18s ease-out both;
+}
+@keyframes ld-menu-in {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: none; }
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+/* 菜单按钮图标：默认汉堡，展开后换成关闭 */
+#mobileMenuToggle .ld-menu-icon,
+#mobileMenuToggle .ld-close-icon {
+    align-items: center;
+    justify-content: center;
+}
+#mobileMenuToggle .ld-close-icon { display: none; }
+#mobileMenuToggle[aria-expanded="true"] .ld-menu-icon { display: none; }
+#mobileMenuToggle[aria-expanded="true"] .ld-close-icon { display: inline-flex; }
+
+/* —— 细节统一 —— */
+h1, h2, h3 {
+    text-wrap: balance;
+}
+img {
+    max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .announce,
+    .skip-link,
+    body > header,
+    #mobileMenu,
+    .scroll-progress {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

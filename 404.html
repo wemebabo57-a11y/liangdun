@@ -6,7 +6,7 @@
     <title>404 · 页面未找到 · 量盾安全软件</title>
     <meta name="description" content="页面未找到——返回量盾安全软件首页，或下载量盾安全中心 6.4。">
     <link rel="canonical" href="https://liangdun.top/">
-    <meta name="theme-color" content="#2563eb">
+    <meta name="theme-color" content="#171717">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="量盾安全软件">
     <meta property="og:title" content="404 · 页面未找到 · 量盾安全软件">
@@ -18,29 +18,42 @@
     <meta name="twitter:description" content="页面未找到——返回量盾安全软件首页，或下载量盾安全中心 6.4。">
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://unpkg.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'sans-serif'],
                     },
                     colors: {
+                        /* 与主站一致的墨色体系，替换早期蓝色 brand */
                         brand: {
-                            50: '#eff6ff',
-                            100: '#dbeafe',
-                            200: '#bfdbfe',
-                            400: '#60a5fa',
-                            500: '#3b82f6',
-                            600: '#2563eb',
-                            700: '#1d4ed8',
-                            800: '#1e40af',
-                            900: '#1e3a5f',
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#171717',
+                            700: '#0a0a0a',
+                            800: '#0a0a0a',
+                            900: '#000000',
+                        },
+                        /* slate 映射到中性灰，避免蓝灰与主站撞色 */
+                        slate: {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                            950: '#0a0a0a',
                         }
                     }
                 }
@@ -50,14 +63,14 @@
     <style>
         html { scroll-behavior: smooth; }
         body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
-        ::selection { background: #3b82f6; color: #fff; }
+        ::selection { background: #171717; color: #fff; }
 
         .hero-glow {
             position: absolute;
             width: 600px;
             height: 600px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(59,130,246,0.06) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(23,23,23,0.06) 0%, transparent 70%);
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
@@ -79,27 +92,27 @@
         }
 
         .btn-primary {
-            background: #3b82f6;
+            background: #171717;
             color: #fff;
             transition: all 0.2s ease;
         }
         .btn-primary:hover {
-            background: #2563eb;
-            box-shadow: 0 4px 20px rgba(59,130,246,0.3);
+            background: #171717;
+            box-shadow: 0 4px 20px rgba(23,23,23,0.3);
             transform: translateY(-1px);
         }
         .btn-primary:active { transform: translateY(0); }
 
         .btn-secondary {
             background: #fff;
-            color: #1e3a5f;
+            color: #171717;
             border: 1px solid #e2e8f0;
             transition: all 0.2s ease;
         }
         .btn-secondary:hover {
-            border-color: #3b82f6;
-            color: #2563eb;
-            box-shadow: 0 2px 12px rgba(59,130,246,0.1);
+            border-color: #171717;
+            color: #171717;
+            box-shadow: 0 2px 12px rgba(23,23,23,0.1);
             transform: translateY(-1px);
         }
         .btn-secondary:active { transform: translateY(0); }
@@ -116,7 +129,7 @@
             transition: background 0.15s ease;
         }
         .detail-row:hover {
-            background: #f8fafc;
+            background: #fafafa;
         }
 
         /* 触摸优化 */
@@ -125,15 +138,41 @@
         }
     </style>
     <link rel="icon" href="/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/assets/ui.css">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                if (localStorage.getItem('ld.announce.65') === '1') d.classList.add('announce-dismissed');
+            } catch (e) {}
+        })();
+    </script>
 </head>
 <body class="bg-white font-sans text-slate-800">
 
+    <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
+
+    <!-- 6.5 版本公告 -->
+    <div class="announce" id="announce" role="region" aria-label="6.5 版本公告">
+        <div class="announce__inner">
+            <a class="announce__label" href="/changelog.html#v65" target="_self">
+                <span class="announce__badge">6.5</span>
+                <span class="announce__text">即将重磅推出 · <b>全面重构量盾</b>，耗时最长之作品</span>
+                <span class="announce__cta">了解详情<i data-lucide="arrow-right" class="announce__icon"></i></span>
+            </a>
+            <button type="button" class="announce__close" id="announceClose" aria-label="关闭公告">
+                <i data-lucide="x" class="announce__icon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
     <!-- 固定导航 —— 与官网完全一致 -->
     <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
             <a href="./" class="flex items-center gap-2 sm:gap-3 group">
-                <img src="https://1850287558.v.123pan.cn/1850287558/47986573" width="32" height="32" alt="量盾安全软件" class="w-8 h-8 rounded-lg flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
-                <span class="text-base font-semibold text-slate-900 tracking-tight">量盾安全软件</span>
+                <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
+                <span class="text-sm font-semibold text-neutral-900 tracking-tight">量盾安全软件</span>
             </a>
             <nav class="hidden sm:flex items-center gap-6 md:gap-8">
                 <a href="./#features" class="text-sm text-slate-500 hover:text-brand-600 transition-colors">产品介绍</a>
@@ -141,10 +180,23 @@
                 <a href="./#support" class="text-sm text-slate-500 hover:text-brand-600 transition-colors">支持</a>
                 <a href="./#download" class="text-sm text-slate-500 hover:text-brand-600 transition-colors">下载</a>
             </nav>
+            <button type="button" id="mobileMenuToggle" class="sm:hidden inline-flex items-center justify-center w-11 h-11 -mr-1 rounded-md text-neutral-700 hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+                <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
+            </button>
         </div>
     </header>
 
-    <main class="pt-16 relative">
+    <div id="mobileMenu" class="sm:hidden hidden bg-white border-b border-neutral-200 fixed top-14 left-0 right-0 z-50 shadow-md">
+        <nav class="flex flex-col py-2">
+            <a href="./#features" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">产品介绍</a>
+            <a href="./#details" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">功能详情</a>
+            <a href="./#support" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">支持</a>
+            <a href="./#download" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">下载</a>
+            <a href="./" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50">首页</a>
+        </nav>
+    </div>
+
+    <main id="main" tabindex="-1" class="pt-14 relative">
         <!-- 背景光晕（柔和） -->
         <div class="hero-glow"></div>
 
@@ -189,7 +241,7 @@
                 </div>
 
                 <!-- 联系支持卡片 (完全复用官网风格，并确保邮箱可见) -->
-                <div id="contact-support" class="mt-10 fade-in fade-in-delay-1 scroll-mt-20">
+                <div id="contact-support" class="mt-10 fade-in fade-in-delay-1">
                     <div class="max-w-2xl mx-auto">
                         <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8">
                             <div class="flex items-start gap-4 mb-5">
@@ -301,13 +353,30 @@
     </script>
     <!-- 确保滚动时锚点不被固定头遮挡 -->
     <style>
-        html {
-            scroll-padding-top: 80px;
-        }
         /* 极小屏适配 */
         @media (max-width: 480px) {
             .xs\:block { display: block; }
         }
     </style>
+    <script>
+        (function () {
+            var t = document.getElementById('mobileMenuToggle');
+            var m = document.getElementById('mobileMenu');
+            if (!t || !m) return;
+            t.addEventListener('click', function (e) {
+                e.stopPropagation();
+                var hidden = m.classList.contains('hidden');
+                m.classList.toggle('hidden', !hidden);
+                t.setAttribute('aria-expanded', String(hidden));
+            });
+            m.querySelectorAll('a').forEach(function (a) {
+                a.addEventListener('click', function () {
+                    m.classList.add('hidden');
+                    t.setAttribute('aria-expanded', 'false');
+                });
+            });
+        })();
+    </script>
+    <script src="/assets/ui.js"></script>
 </body>
 </html>

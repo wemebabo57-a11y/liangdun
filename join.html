@@ -162,13 +162,39 @@
     <base target="_blank">
     <style>html { scroll-padding-top: 72px; }</style>
     <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <link rel="stylesheet" href="/assets/ui.css">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                if (localStorage.getItem('ld.announce.65') === '1') d.classList.add('announce-dismissed');
+            } catch (e) {}
+        })();
+    </script>
 </head>
 <body class="bg-white text-neutral-900">
+
+    <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
+
+    <!-- 6.5 版本公告 -->
+    <div class="announce" id="announce" role="region" aria-label="6.5 版本公告">
+        <div class="announce__inner">
+            <a class="announce__label" href="/changelog.html#v65" target="_self">
+                <span class="announce__badge">6.5</span>
+                <span class="announce__text">即将重磅推出 · <b>全面重构量盾</b>，耗时最长之作品</span>
+                <span class="announce__cta">了解详情<i data-lucide="arrow-right" class="announce__icon"></i></span>
+            </a>
+            <button type="button" class="announce__close" id="announceClose" aria-label="关闭公告">
+                <i data-lucide="x" class="announce__icon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
     <div class="scroll-progress" id="scrollProgress"></div>
     <header class="fixed top-0 left-0 right-0 z-[var(--z-header)] bg-white/90 backdrop-blur-md border-b border-neutral-200">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
             <a href="/index.html" class="flex items-center gap-2.5 kbd-focus rounded" target="_self">
-                <img src="https://pan.kslinmeng.cn/view.php/a969af51b121abb0b57963fbed808ce5.png" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
+                <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-sm font-semibold text-neutral-900">量盾安全软件</span>
             </a>
             <nav class="hidden md:flex items-center gap-6">
@@ -180,7 +206,7 @@
                 <a href="https://liangdun.top/tools.html" rel="noopener" class="link text-sm">工具站</a>
             </nav>
             <button type="button" id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-neutral-700 hover:bg-neutral-100 kbd-focus" aria-label="打开菜单" aria-expanded="false">
-                <i data-lucide="menu" class="w-5 h-5"></i>
+                <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
             </button>
         </div>
     </header>
@@ -195,7 +221,7 @@
         </nav>
     </div>
 
-    <main class="pt-14">
+    <main id="main" tabindex="-1" class="pt-14">
 
         <!-- Hero -->
         <section class="relative">
@@ -203,7 +229,7 @@
             <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-14 pb-8 sm:pt-20 sm:pb-12 relative z-10">
                 <div class="text-center scroll-reveal">
                     <div class="logo-glow inline-block mb-6">
-                        <img src="https://pan.kslinmeng.cn/view.php/a969af51b121abb0b57963fbed808ce5.png" alt="量盾安全软件" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl mx-auto object-contain shadow-sm relative z-10" decoding="async">
+                        <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl mx-auto object-contain shadow-sm relative z-10" decoding="async">
                     </div>
                     <p class="section-title mb-3">加入我们</p>
                     <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-neutral-900 tracking-tight mb-4">
@@ -462,18 +488,15 @@
                 const isHidden = mobileMenu.classList.contains('hidden');
                 mobileMenu.classList.toggle('hidden', !isHidden);
                 this.setAttribute('aria-expanded', String(isHidden));
-                this.querySelector('i[data-lucide]').setAttribute('data-lucide', isHidden ? 'x' : 'menu');
-                if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
             });
             mobileMenu.querySelectorAll('a').forEach(a => {
                 a.addEventListener('click', () => {
                     mobileMenu.classList.add('hidden');
                     mobileMenuToggle.setAttribute('aria-expanded', 'false');
-                    mobileMenuToggle.querySelector('i[data-lucide]').setAttribute('data-lucide', 'menu');
-                    if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
                 });
             });
         }
     </script>
+    <script src="/assets/ui.js"></script>
 </body>
 </html>

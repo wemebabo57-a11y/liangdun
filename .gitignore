@@ -1,0 +1,7 @@
+# 本地工具与密钥，永不提交
+github-token.txt
+gh_tmp/
+.shots/
+probe-gh.sh
+*.out
+*.err

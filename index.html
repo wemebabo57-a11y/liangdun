@@ -32,11 +32,14 @@
                         mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
                     },
                     colors: {
+                        /* 墨色体系；历史遗留令牌，统一为中性与近黑 */
                         brand: {
-                            50: '#f7f7f5',
-                            100: '#e9e9e6',
-                            600: '#2563eb',
-                            700: '#1d4ed8',
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            400: '#a3a3a3',
+                            600: '#171717',
+                            700: '#0a0a0a',
                         }
                     }
                 }
@@ -431,8 +434,34 @@
 <base target="_blank">
     <style>html { scroll-padding-top: 72px; }</style>
     <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <link rel="stylesheet" href="/assets/ui.css">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                if (localStorage.getItem('ld.announce.65') === '1') d.classList.add('announce-dismissed');
+            } catch (e) {}
+        })();
+    </script>
 </head>
 <body class="bg-white text-neutral-900">
+
+    <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
+
+    <!-- 6.5 版本公告 -->
+    <div class="announce" id="announce" role="region" aria-label="6.5 版本公告">
+        <div class="announce__inner">
+            <a class="announce__label" href="/changelog.html#v65" target="_self">
+                <span class="announce__badge">6.5</span>
+                <span class="announce__text">即将重磅推出 · <b>全面重构量盾</b>，耗时最长之作品</span>
+                <span class="announce__cta">了解详情<i data-lucide="arrow-right" class="announce__icon"></i></span>
+            </a>
+            <button type="button" class="announce__close" id="announceClose" aria-label="关闭公告">
+                <i data-lucide="x" class="announce__icon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
 
     <!-- 滚动进度条 -->
     <div class="scroll-progress" id="scrollProgress"></div>
@@ -456,7 +485,7 @@
                 <a href="https://liangdun.wemebabo57.workers.dev/" target="_blank" rel="noopener" class="link text-sm">国际站</a>
             </nav>
             <button type="button" id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-neutral-700 hover:bg-neutral-100 kbd-focus" aria-label="打开菜单" aria-expanded="false">
-                <i data-lucide="menu" class="w-5 h-5"></i>
+                <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
             </button>
         </div>
     </header>
@@ -475,7 +504,7 @@
         </nav>
     </div>
 
-    <main class="pt-14">
+    <main id="main" tabindex="-1" class="pt-14">
 
         <!-- Hero -->
         <section class="relative">
@@ -1316,18 +1345,12 @@
                 const isHidden = mobileMenu.classList.contains('hidden');
                 mobileMenu.classList.toggle('hidden', !isHidden);
                 this.setAttribute('aria-expanded', String(isHidden));
-                const icon = this.querySelector('i[data-lucide]');
-                icon.setAttribute('data-lucide', isHidden ? 'x' : 'menu');
-                if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
             });
             // 点击菜单项后关闭
             mobileMenu.querySelectorAll('a').forEach(a => {
                 a.addEventListener('click', () => {
                     mobileMenu.classList.add('hidden');
                     mobileMenuToggle.setAttribute('aria-expanded', 'false');
-                    const icon = mobileMenuToggle.querySelector('i[data-lucide]');
-                    icon.setAttribute('data-lucide', 'menu');
-                    if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
                 });
             });
         }
@@ -1500,5 +1523,6 @@
             }
         });
     </script>
+    <script src="/assets/ui.js"></script>
 </body>
 </html>

@@ -164,6 +164,25 @@
         .change-item:hover { border-left-color: #171717; }
         .tag-new { background: #171717; color: #fff; }
         .tag-improve { background: #f5f5f5; color: #525252; }
+
+        /* 6.5 预告卡片 */
+        #v65 { scroll-margin-top: 1.5rem; }
+        .v65-card {
+            border: 1px solid #171717;
+            background: linear-gradient(180deg, #fafafa 0%, #ffffff 62%);
+        }
+        .v65-card:hover { box-shadow: 0 14px 34px -24px rgba(23,23,23,0.5); }
+        .v65-card .change-item { border-left-color: #d4d4d4; }
+        .v65-card .change-item:hover { border-left-color: #171717; }
+        .v65-card .tag-preview { background: #ffffff; color: #171717; border: 1px solid #d4d4d4; }
+        .v65-link {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-size: 13px; font-weight: 600; color: #171717;
+            border-bottom: 1px solid #d4d4d4; padding-bottom: 2px;
+            transition: border-color 0.2s ease;
+        }
+        .v65-link:hover { border-bottom-color: #171717; }
+        @media (prefers-reduced-motion: reduce) { .badge-new { animation: none; } }
         .tag-fix { background: #fafafa; color: #737373; border: 1px solid #e5e5e5; }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
@@ -175,14 +194,40 @@
     <base target="_blank">
     <style>html { scroll-padding-top: 72px; }</style>
     <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <link rel="stylesheet" href="/assets/ui.css">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                if (localStorage.getItem('ld.announce.65') === '1') d.classList.add('announce-dismissed');
+            } catch (e) {}
+        })();
+    </script>
 </head>
 <body class="bg-white text-neutral-900">
+
+    <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
+
+    <!-- 6.5 版本公告 -->
+    <div class="announce" id="announce" role="region" aria-label="6.5 版本公告">
+        <div class="announce__inner">
+            <a class="announce__label" href="/changelog.html#v65" target="_self">
+                <span class="announce__badge">6.5</span>
+                <span class="announce__text">即将重磅推出 · <b>全面重构量盾</b>，耗时最长之作品</span>
+                <span class="announce__cta">了解详情<i data-lucide="arrow-right" class="announce__icon"></i></span>
+            </a>
+            <button type="button" class="announce__close" id="announceClose" aria-label="关闭公告">
+                <i data-lucide="x" class="announce__icon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
     <div class="scroll-progress" id="scrollProgress"></div>
 
     <header class="fixed top-0 left-0 right-0 z-[var(--z-header)] bg-white/90 backdrop-blur-md border-b border-neutral-200">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
             <a href="/index.html" class="flex items-center gap-2.5 kbd-focus rounded" target="_self">
-                <img src="https://pan.kslinmeng.cn/view.php/a969af51b121abb0b57963fbed808ce5.png" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
+                <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-sm font-semibold text-neutral-900">量盾安全软件</span>
             </a>
             <nav class="hidden md:flex items-center gap-6">
@@ -194,7 +239,7 @@
                 <a href="https://liangdun.top/tools.html" rel="noopener" class="link text-sm">工具站</a>
             </nav>
             <button type="button" id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-neutral-700 hover:bg-neutral-100 kbd-focus" aria-label="打开菜单" aria-expanded="false">
-                <i data-lucide="menu" class="w-5 h-5"></i>
+                <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
             </button>
         </div>
     </header>
@@ -209,7 +254,7 @@
         </nav>
     </div>
 
-    <main class="pt-14">
+    <main id="main" tabindex="-1" class="pt-14">
         <!-- Hero -->
         <section class="relative">
             <div class="hero-bg"></div>
@@ -239,6 +284,53 @@
 
                 <div class="relative">
                     <div class="timeline-line"></div>
+
+                    <!-- 版本 6.5 预告 -->
+                    <div id="v65" class="relative flex gap-5 sm:gap-7 pb-10 scroll-reveal">
+                        <div class="timeline-dot">
+                            <i data-lucide="hourglass" class="w-5 h-5"></i>
+                        </div>
+                        <div class="card v65-card rounded-xl p-6 sm:p-7 flex-1 min-w-0">
+                            <div class="flex items-start justify-between gap-3 mb-4 flex-wrap">
+                                <div class="min-w-0">
+                                    <div class="flex items-center gap-2 mb-2 flex-wrap">
+                                        <span class="version-badge tabular-nums">v6.5</span>
+                                        <span class="update-tag" style="background:#ffffff;color:#171717;border:1px solid #d4d4d4;">即将推出</span>
+                                    </div>
+                                    <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.5</h3>
+                                </div>
+                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                                    <span>待发布</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-neutral-600 leading-relaxed mb-5">
+                                全面重构量盾，也是这个项目耗时最长的一次迭代。内核防护、界面与性能整体重写，而不只是换一层外观。
+                            </p>
+                            <div class="space-y-2.5">
+                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
+                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">重构</span>
+                                    <span class="text-sm text-neutral-700 leading-relaxed">内核防护与主动防御引擎重写，检测链路整体提速</span>
+                                </div>
+                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
+                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">重构</span>
+                                    <span class="text-sm text-neutral-700 leading-relaxed">界面与交互重新设计，信息层级与操作路径更清晰</span>
+                                </div>
+                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
+                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">重构</span>
+                                    <span class="text-sm text-neutral-700 leading-relaxed">安装包体积与运行时内存占用进一步压缩</span>
+                                </div>
+                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
+                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">优化</span>
+                                    <span class="text-sm text-neutral-700 leading-relaxed">病毒库更新与云查杀协同更顺畅，规则下发更快</span>
+                                </div>
+                            </div>
+                            <div class="mt-5 pt-4 border-t border-neutral-100 flex items-center justify-between gap-3 flex-wrap">
+                                <span class="text-xs text-neutral-400">正式发布后将在本页第一时间更新完整说明</span>
+                                <a href="/download.html" class="v65-link" target="_self">关注发布<i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+                            </div>
+                        </div>
+                    </div>
 
                     <!-- 版本 6.4 -->
                     <div class="relative flex gap-5 sm:gap-7 pb-10 scroll-reveal">
@@ -600,18 +692,15 @@
                 const isHidden = mobileMenu.classList.contains('hidden');
                 mobileMenu.classList.toggle('hidden', !isHidden);
                 this.setAttribute('aria-expanded', String(isHidden));
-                this.querySelector('i[data-lucide]').setAttribute('data-lucide', isHidden ? 'x' : 'menu');
-                if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
             });
             mobileMenu.querySelectorAll('a').forEach(a => {
                 a.addEventListener('click', () => {
                     mobileMenu.classList.add('hidden');
                     mobileMenuToggle.setAttribute('aria-expanded', 'false');
-                    mobileMenuToggle.querySelector('i[data-lucide]').setAttribute('data-lucide', 'menu');
-                    if (window.lucide) { try { lucide.createIcons(); } catch (e) {} }
                 });
             });
         }
     </script>
+    <script src="/assets/ui.js"></script>
 </body>
 </html>

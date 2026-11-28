@@ -6,7 +6,7 @@
     <title>量盾工具站 · 轻量实用工具集</title>
     <meta name="description" content="量盾工具站：轻量实用的在线工具集，本地运行、无广告。">
     <link rel="canonical" href="https://liangdun.top/tools.html">
-    <meta name="theme-color" content="#2563eb">
+    <meta name="theme-color" content="#171717">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="量盾安全软件">
     <meta property="og:title" content="量盾工具站 · 轻量实用工具集">
@@ -19,31 +19,44 @@
     <link rel="icon" href="/favicon.png" type="image/png">
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://unpkg.com">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://cdn.tailwindcss.com">
     </script>
     <script src="https://unpkg.com/lucide@latest">
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'sans-serif'],
                     },
                     colors: {
+                        /* 与主站一致的墨色体系，替换早期蓝色 brand */
                         brand: {
-                            50: '#eff6ff',
-                            100: '#dbeafe',
-                            200: '#bfdbfe',
-                            400: '#60a5fa',
-                            500: '#3b82f6',
-                            600: '#2563eb',
-                            700: '#1d4ed8',
-                            800: '#1e40af',
-                            900: '#1e3a5f',
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#171717',
+                            700: '#0a0a0a',
+                            800: '#0a0a0a',
+                            900: '#000000',
+                        },
+                        /* slate 映射到中性灰，避免蓝灰与主站撞色 */
+                        slate: {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                            950: '#0a0a0a',
                         }
                     }
                 }
@@ -66,7 +79,7 @@
             overflow-x: hidden;
         }
         ::selection {
-            background: #3b82f6;
+            background: #171717;
             color: #fff;
         }
 
@@ -77,14 +90,14 @@
             left: 0;
             height: 2px;
             width: 0%;
-            background: linear-gradient(90deg, #3b82f6 0%, #60a5fa 100%);
+            background: linear-gradient(90deg, #171717 0%, #a3a3a3 100%);
             z-index: var(--z-overlay);
             transition: width 0.1s ease-out;
         }
 
         /* Hero 背景动画 */
         .hero-section {
-            background: linear-gradient(180deg, #f8faff 0%, #ffffff 100%);
+            background: linear-gradient(180deg, #fafafa 0%, #ffffff 100%);
             position: relative;
             overflow: hidden;
         }
@@ -97,7 +110,7 @@
             width: 800px;
             height: 800px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(59, 130, 246, 0.08) 0%, rgba(59, 130, 246, 0.02) 40%, transparent 70%);
+            background: radial-gradient(circle, rgba(23, 23, 23, 0.08) 0%, rgba(23, 23, 23, 0.02) 40%, transparent 70%);
             pointer-events: none;
             animation: heroPulse 6s ease-in-out infinite;
         }
@@ -109,7 +122,7 @@
             width: 400px;
             height: 400px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(147, 197, 253, 0.1) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(163, 163, 163, 0.1) 0%, transparent 70%);
             pointer-events: none;
             animation: heroPulse 8s ease-in-out infinite reverse;
         }
@@ -127,8 +140,8 @@
 
         /* 网格装饰 */
         .grid-bg {
-            background-image: linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
+            background-image: linear-gradient(rgba(23, 23, 23, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(23, 23, 23, 0.03) 1px, transparent 1px);
             background-size: 60px 60px;
         }
 
@@ -164,7 +177,7 @@
             position: absolute;
             inset: -4px;
             border-radius: 20px;
-            background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(147, 197, 253, 0.1));
+            background: linear-gradient(135deg, rgba(23, 23, 23, 0.2), rgba(163, 163, 163, 0.1));
             filter: blur(12px);
             z-index: -1;
             animation: logoGlow 3s ease-in-out infinite;
@@ -181,7 +194,7 @@
 
         /* 按钮样式 */
         .btn-primary {
-            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            background: linear-gradient(135deg, #171717 0%, #171717 100%);
             color: #fff;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
             position: relative;
@@ -192,7 +205,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            background: linear-gradient(135deg, #171717 0%, #0a0a0a 100%);
             opacity: 0;
             transition: opacity 0.3s ease;
         }
@@ -200,7 +213,7 @@
             opacity: 1;
         }
         .btn-primary:hover {
-            box-shadow: 0 8px 30px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 8px 30px rgba(23, 23, 23, 0.35);
             transform: translateY(-2px);
         }
         .btn-primary:active {
@@ -214,15 +227,15 @@
 
         .btn-secondary {
             background: #fff;
-            color: #1e3a5f;
+            color: #171717;
             border: 1.5px solid #e2e8f0;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
             cursor: pointer;
         }
         .btn-secondary:hover {
-            border-color: #3b82f6;
-            color: #2563eb;
-            box-shadow: 0 4px 20px rgba(59, 130, 246, 0.1);
+            border-color: #171717;
+            color: #171717;
+            box-shadow: 0 4px 20px rgba(23, 23, 23, 0.1);
             transform: translateY(-2px);
         }
         .btn-secondary:active {
@@ -242,7 +255,7 @@
             left: 0;
             right: 0;
             height: 2px;
-            background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+            background: linear-gradient(90deg, transparent, #171717, transparent);
             transform: scaleX(0);
             transform-origin: center;
             transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
@@ -250,7 +263,7 @@
         .feature-card:hover {
             box-shadow: 0 12px 40px rgba(0, 0, 0, 0.06), 0 2px 8px rgba(0, 0, 0, 0.04);
             transform: translateY(-4px);
-            border-color: rgba(59, 130, 246, 0.3);
+            border-color: rgba(23, 23, 23, 0.3);
         }
         .feature-card:hover::before {
             transform: scaleX(1);
@@ -265,7 +278,7 @@
             position: absolute;
             inset: 0;
             border-radius: 12px;
-            background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), transparent);
+            background: linear-gradient(135deg, rgba(23, 23, 23, 0.08), transparent);
             opacity: 0;
             transition: opacity 0.3s ease;
         }
@@ -291,7 +304,7 @@
             background: linear-gradient(90deg, transparent 0%, #e2e8f0 50%, transparent 100%);
         }
         .section-alt {
-            background: linear-gradient(180deg, #f8faff 0%, #ffffff 100%);
+            background: linear-gradient(180deg, #fafafa 0%, #ffffff 100%);
         }
 
         /* 工具徽章占位装饰 */
@@ -304,12 +317,12 @@
             font-size: 10px;
             font-weight: 600;
             letter-spacing: 0.05em;
-            background: #eef2ff;
-            color: #2563eb;
+            background: #f5f5f5;
+            color: #171717;
             transition: all 0.3s ease;
         }
         .tool-badge:hover {
-            background: #2563eb;
+            background: #171717;
             color: #fff;
             transform: translateY(-1px);
         }
@@ -325,7 +338,7 @@
             bottom: -4px;
             width: 0;
             height: 1px;
-            background: #2563eb;
+            background: #171717;
             transition: width 0.25s ease;
         }
         .nav-link:hover::after {
@@ -340,7 +353,7 @@
             width: 42px;
             height: 42px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            background: linear-gradient(135deg, #171717 0%, #171717 100%);
             color: #fff;
             display: flex;
             align-items: center;
@@ -349,7 +362,7 @@
             pointer-events: none;
             transform: translateY(10px);
             transition: all 0.3s cubic-bezier(0.16,1,0.3,1);
-            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
+            box-shadow: 0 6px 20px rgba(23, 23, 23, 0.35);
             z-index: var(--z-toast);
             cursor: pointer;
             border: none;
@@ -361,14 +374,14 @@
         }
         .back-to-top:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 28px rgba(59, 130, 246, 0.45);
+            box-shadow: 0 10px 28px rgba(23, 23, 23, 0.45);
         }
 
         .tabular-nums { font-variant-numeric: tabular-nums; }
 
         /* Toast 通知 */
         .toast-item {
-            background: #1e293b;
+            background: #171717;
             color: #fff;
             padding: 12px 16px;
             border-radius: 10px;
@@ -404,18 +417,44 @@
     </style>
     <style>html { scroll-padding-top: 72px; }</style>
     <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <link rel="stylesheet" href="/assets/ui.css">
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add('js');
+            try {
+                if (localStorage.getItem('ld.announce.65') === '1') d.classList.add('announce-dismissed');
+            } catch (e) {}
+        })();
+    </script>
 </head>
 <body class="bg-white font-sans text-slate-800">
+
+    <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
+
+    <!-- 6.5 版本公告 -->
+    <div class="announce" id="announce" role="region" aria-label="6.5 版本公告">
+        <div class="announce__inner">
+            <a class="announce__label" href="/changelog.html#v65" target="_self">
+                <span class="announce__badge">6.5</span>
+                <span class="announce__text">即将重磅推出 · <b>全面重构量盾</b>，耗时最长之作品</span>
+                <span class="announce__cta">了解详情<i data-lucide="arrow-right" class="announce__icon"></i></span>
+            </a>
+            <button type="button" class="announce__close" id="announceClose" aria-label="关闭公告">
+                <i data-lucide="x" class="announce__icon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
 
     <!-- 滚动进度条 -->
     <div class="scroll-progress" id="scrollProgress"></div>
 
     <!-- 顶部导航 -->
     <header class="fixed top-0 left-0 right-0 z-[var(--z-header)] bg-white/85 backdrop-blur-xl border-b border-slate-100/80">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
             <a href="#" class="flex items-center gap-2 sm:gap-3 group">
-                <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾安全软件" width="32" height="32" class="w-8 h-8 rounded-lg flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
-                <span class="text-base font-semibold text-slate-900 tracking-tight">量盾工具站</span>
+                <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
+                <span class="text-sm font-semibold text-neutral-900 tracking-tight">量盾工具站</span>
             </a>
             <nav class="hidden md:flex items-center gap-6 lg:gap-8">
                 <a href="#tools" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors">工具集</a>
@@ -425,20 +464,31 @@
                 <a href="/about.html" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors" target="_self">关于</a>
                 <a href="#support" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors">支持</a>
             </nav>
-            <div class="md:hidden">
-                <span class="text-xs text-slate-400">工具站</span>
-            </div>
+            <button type="button" id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 -mr-1 rounded-md text-neutral-700 hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+                <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
+            </button>
         </div>
     </header>
 
-    <main class="pt-16">
+    <div id="mobileMenu" class="md:hidden hidden bg-white border-b border-neutral-200 fixed top-14 left-0 right-0 z-[var(--z-header)] shadow-md">
+        <nav class="flex flex-col py-2">
+            <a href="#tools" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">工具集</a>
+            <a href="/index.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">首页</a>
+            <a href="/download.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">下载</a>
+            <a href="/changelog.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">更新日志</a>
+            <a href="/about.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">关于</a>
+            <a href="#support" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50">支持</a>
+        </nav>
+    </div>
+
+    <main id="main" tabindex="-1" class="pt-14">
         <!-- Hero 区域 -->
         <section class="hero-section grid-bg relative">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-16 pb-8 sm:pt-28 sm:pb-12 relative z-10">
                 <div class="text-center fade-in">
                     <div class="flex items-center justify-center gap-3 mb-6">
                         <div class="logo-glow inline-block">
-                            <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾工具站" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl shadow-lg shadow-brand-500/20 object-contain relative z-10" decoding="async">
+                            <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾工具站" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl shadow-lg shadow-brand-500/20 object-contain relative z-10" decoding="async">
                         </div>
                     </div>
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight leading-tight mb-4">
@@ -636,7 +686,7 @@
                 <div class="max-w-3xl mx-auto scroll-reveal">
                     <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 text-center">
                         <div class="flex justify-center mb-5">
-                            <img src="https://1850287558.v.123pan.cn/1850287558/47986573" alt="量盾工具站" width="64" height="64" loading="lazy" class="w-16 h-16 rounded-xl shadow-md object-contain" decoding="async">
+                            <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾工具站" width="64" height="64" loading="lazy" class="w-16 h-16 rounded-xl shadow-md object-contain" decoding="async">
                         </div>
                         <div class="space-y-4 text-sm text-slate-500 leading-relaxed">
                             <p>
@@ -813,5 +863,25 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     </script>
+    <script>
+        (function () {
+            var t = document.getElementById('mobileMenuToggle');
+            var m = document.getElementById('mobileMenu');
+            if (!t || !m) return;
+            t.addEventListener('click', function (e) {
+                e.stopPropagation();
+                var hidden = m.classList.contains('hidden');
+                m.classList.toggle('hidden', !hidden);
+                t.setAttribute('aria-expanded', String(hidden));
+            });
+            m.querySelectorAll('a').forEach(function (a) {
+                a.addEventListener('click', function () {
+                    m.classList.add('hidden');
+                    t.setAttribute('aria-expanded', 'false');
+                });
+            });
+        })();
+    </script>
+    <script src="/assets/ui.js"></script>
 </body>
 </html>

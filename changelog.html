@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
     <title>更新日志 · 量盾安全软件</title>
-    <meta name="description" content="量盾安全中心版本演进时间线：6.4、6.2、6.1 Pro 等版本的更新内容与改进记录。">
+    <meta name="description" content="量盾安全中心 6.5.0 已重磅推出，全面重构 UI 架构；另有 6.4、6.2、6.1 Pro 等历史版本记录。">
     <link rel="canonical" href="https://liangdun.top/changelog.html">
     <meta name="theme-color" content="#171717">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="量盾安全软件">
     <meta property="og:title" content="更新日志 · 量盾安全软件">
-    <meta property="og:description" content="量盾安全中心版本演进时间线：6.4、6.2、6.1 Pro 等版本的更新内容与改进记录。">
+    <meta property="og:description" content="量盾安全中心 6.5.0 已重磅推出，全面重构 UI 架构；另有 6.4、6.2、6.1 Pro 等历史版本记录。">
     <meta property="og:url" content="https://liangdun.top/changelog.html">
     <meta property="og:image" content="https://liangdun.top/favicon.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="更新日志 · 量盾安全软件">
-    <meta name="twitter:description" content="量盾安全中心版本演进时间线：6.4、6.2、6.1 Pro 等版本的更新内容与改进记录。">
+    <meta name="twitter:description" content="量盾安全中心 6.5.0 已重磅推出，全面重构 UI 架构；另有 6.4、6.2、6.1 Pro 等历史版本记录。">
     <link rel="icon" href="/favicon.png" type="image/png">
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://unpkg.com">
@@ -165,7 +165,7 @@
         .tag-new { background: #171717; color: #fff; }
         .tag-improve { background: #f5f5f5; color: #525252; }
 
-        /* 6.5 预告卡片 */
+        /* 6.5.0 发布卡片 */
         #v65 { scroll-margin-top: 1.5rem; }
         .v65-card {
             border: 1px solid #171717;
@@ -174,7 +174,6 @@
         .v65-card:hover { box-shadow: 0 14px 34px -24px rgba(23,23,23,0.5); }
         .v65-card .change-item { border-left-color: #d4d4d4; }
         .v65-card .change-item:hover { border-left-color: #171717; }
-        .v65-card .tag-preview { background: #ffffff; color: #171717; border: 1px solid #d4d4d4; }
         .v65-link {
             display: inline-flex; align-items: center; gap: 6px;
             font-size: 13px; font-weight: 600; color: #171717;
@@ -200,7 +199,7 @@
             var d = document.documentElement;
             d.classList.add('js');
             try {
-                if (localStorage.getItem('ld.announce.65') === '1') d.classList.add('announce-dismissed');
+                if (localStorage.getItem('ld.announce.6.5.0') === '1') d.classList.add('announce-dismissed');
             } catch (e) {}
         })();
     </script>
@@ -209,12 +208,12 @@
 
     <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
 
-    <!-- 6.5 版本公告 -->
-    <div class="announce" id="announce" role="region" aria-label="6.5 版本公告">
+    <!-- 6.5.0 版本公告 -->
+    <div class="announce" id="announce" role="region" aria-label="6.5.0 版本公告">
         <div class="announce__inner">
             <a class="announce__label" href="/changelog.html#v65" target="_self">
-                <span class="announce__badge">6.5</span>
-                <span class="announce__text">即将重磅推出 · <b>全面重构量盾</b>，耗时最长之作品</span>
+                <span class="announce__badge">6.5.0</span>
+                <span class="announce__text">已重磅推出 · <b>全面重构 UI 架构</b>，量盾最强作品</span>
                 <span class="announce__cta">了解详情<i data-lucide="arrow-right" class="announce__icon"></i></span>
             </a>
             <button type="button" class="announce__close" id="announceClose" aria-label="关闭公告">
@@ -285,49 +284,35 @@
                 <div class="relative">
                     <div class="timeline-line"></div>
 
-                    <!-- 版本 6.5 预告 -->
+                    <!-- 版本 6.5.0 -->
                     <div id="v65" class="relative flex gap-5 sm:gap-7 pb-10 scroll-reveal">
                         <div class="timeline-dot">
-                            <i data-lucide="hourglass" class="w-5 h-5"></i>
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
                         </div>
                         <div class="card v65-card rounded-xl p-6 sm:p-7 flex-1 min-w-0">
                             <div class="flex items-start justify-between gap-3 mb-4 flex-wrap">
                                 <div class="min-w-0">
                                     <div class="flex items-center gap-2 mb-2 flex-wrap">
-                                        <span class="version-badge tabular-nums">v6.5</span>
-                                        <span class="update-tag" style="background:#ffffff;color:#171717;border:1px solid #d4d4d4;">即将推出</span>
+                                        <span class="version-badge tabular-nums">v6.5.0</span>
+                                        <span class="update-tag">最新版</span>
+                                        <span class="badge-new">NEW</span>
                                     </div>
-                                    <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.5</h3>
+                                    <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.5.0 已重磅推出</h3>
                                 </div>
                                 <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
-                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i>
-                                    <span>待发布</span>
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                                    <time datetime="2026-11">2026-11</time>
                                 </div>
                             </div>
                             <p class="text-sm text-neutral-600 leading-relaxed mb-5">
-                                全面重构量盾，也是这个项目耗时最长的一次迭代。内核防护、界面与性能整体重写，而不只是换一层外观。
+                                全面重构 UI 架构，量盾最强作品。
                             </p>
-                            <div class="space-y-2.5">
-                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
-                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">重构</span>
-                                    <span class="text-sm text-neutral-700 leading-relaxed">内核防护与主动防御引擎重写，检测链路整体提速</span>
-                                </div>
-                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
-                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">重构</span>
-                                    <span class="text-sm text-neutral-700 leading-relaxed">界面与交互重新设计，信息层级与操作路径更清晰</span>
-                                </div>
-                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
-                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">重构</span>
-                                    <span class="text-sm text-neutral-700 leading-relaxed">安装包体积与运行时内存占用进一步压缩</span>
-                                </div>
-                                <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
-                                    <span class="tag-preview px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">优化</span>
-                                    <span class="text-sm text-neutral-700 leading-relaxed">病毒库更新与云查杀协同更顺畅，规则下发更快</span>
-                                </div>
+                            <div class="change-item pl-3.5 py-1.5 flex items-start gap-3">
+                                <span class="tag-improve px-2 py-0.5 rounded text-[11px] font-semibold tracking-wide flex-shrink-0 mt-0.5">重构</span>
+                                <span class="text-sm text-neutral-700 leading-relaxed">界面与交互重新设计，信息层级与操作路径更清晰</span>
                             </div>
-                            <div class="mt-5 pt-4 border-t border-neutral-100 flex items-center justify-between gap-3 flex-wrap">
-                                <span class="text-xs text-neutral-400">正式发布后将在本页第一时间更新完整说明</span>
-                                <a href="/download.html" class="v65-link" target="_self">关注发布<i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+                            <div class="mt-5 pt-4 border-t border-neutral-100">
+                                <a href="/download.html" class="v65-link" target="_self">下载 6.5.0<i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
                             </div>
                         </div>
                     </div>
@@ -335,15 +320,14 @@
                     <!-- 版本 6.4 -->
                     <div class="relative flex gap-5 sm:gap-7 pb-10 scroll-reveal">
                         <div class="timeline-dot">
-                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            <i data-lucide="history" class="w-5 h-5"></i>
                         </div>
                         <div class="card rounded-xl p-6 sm:p-7 flex-1 min-w-0">
                             <div class="flex items-start justify-between gap-3 mb-5 flex-wrap">
                                 <div class="min-w-0">
                                     <div class="flex items-center gap-2 mb-2 flex-wrap">
                                         <span class="version-badge tabular-nums">v6.4</span>
-                                        <span class="update-tag">最新版</span>
-                                        <span class="badge-new">NEW</span>
+                                        <span class="update-tag">历史版本</span>
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.4</h3>
                                 </div>
@@ -606,7 +590,7 @@
                         想体验最新版本？
                     </h2>
                     <p class="text-sm sm:text-base text-neutral-500 max-w-md mx-auto leading-relaxed mb-7">
-                        立即下载量盾安全中心 6.4，享受全面升级的安全防护能力。如有建议或反馈，欢迎随时告诉我们。
+                        立即下载量盾安全中心 6.5.0，体验重构后的界面。如有建议或反馈，欢迎随时告诉我们。
                     </p>
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
                         <a href="/download.html" class="btn-primary inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg text-sm font-medium kbd-focus" target="_self">
@@ -701,6 +685,6 @@
             });
         }
     </script>
-    <script src="/assets/ui.js"></script>
+    <script src="/assets/ui.js?v=6.5.0"></script>
 </body>
 </html>

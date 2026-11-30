@@ -423,7 +423,7 @@
             var d = document.documentElement;
             d.classList.add('js');
             try {
-                if (localStorage.getItem('ld.announce.65') === '1') d.classList.add('announce-dismissed');
+                if (localStorage.getItem('ld.announce.6.5.0') === '1') d.classList.add('announce-dismissed');
             } catch (e) {}
         })();
     </script>
@@ -432,12 +432,12 @@
 
     <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
 
-    <!-- 6.5 版本公告 -->
-    <div class="announce" id="announce" role="region" aria-label="6.5 版本公告">
+    <!-- 6.5.0 版本公告 -->
+    <div class="announce" id="announce" role="region" aria-label="6.5.0 版本公告">
         <div class="announce__inner">
             <a class="announce__label" href="/changelog.html#v65" target="_self">
-                <span class="announce__badge">6.5</span>
-                <span class="announce__text">即将重磅推出 · <b>全面重构量盾</b>，耗时最长之作品</span>
+                <span class="announce__badge">6.5.0</span>
+                <span class="announce__text">已重磅推出 · <b>全面重构 UI 架构</b>，量盾最强作品</span>
                 <span class="announce__cta">了解详情<i data-lucide="arrow-right" class="announce__icon"></i></span>
             </a>
             <button type="button" class="announce__close" id="announceClose" aria-label="关闭公告">
@@ -882,6 +882,6 @@
             });
         })();
     </script>
-    <script src="/assets/ui.js"></script>
+    <script src="/assets/ui.js?v=6.5.0"></script>
 </body>
 </html>

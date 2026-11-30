@@ -33,7 +33,7 @@
     /* 2. 关闭公告条并记住选择 */
     function dismissBanner() {
         if (!banner) return;
-        try { localStorage.setItem('ld.announce.65', '1'); } catch (e) {}
+        try { localStorage.setItem('ld.announce.6.5.0', '1'); } catch (e) {}
         banner.classList.add('is-closing');
         window.setTimeout(function () {
             doc.classList.add('announce-dismissed');

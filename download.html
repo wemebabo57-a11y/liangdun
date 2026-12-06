@@ -193,7 +193,7 @@
     <base target="_blank">
     <style>html { scroll-padding-top: 72px; }</style>
     <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
-    <link rel="stylesheet" href="/assets/ui.css">
+    <link rel="stylesheet" href="/assets/ui.css?v=6.5.1">
     <script>
         (function () {
             var d = document.documentElement;
@@ -229,13 +229,15 @@
                 <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-sm font-semibold text-neutral-900">量盾安全软件</span>
             </a>
-            <nav class="hidden md:flex items-center gap-6">
+            <nav class="hidden md:flex items-center gap-5 lg:gap-7">
                 <a href="/index.html" class="link text-sm" target="_self">首页</a>
-                <a href="/download.html" class="link text-sm nav-active" target="_self">下载</a>
+                <a href="/index.html#features" class="link text-sm" target="_self">产品介绍</a>
+                <a href="/download.html" class="link text-sm nav-active" target="_self" aria-current="page">下载</a>
                 <a href="/changelog.html" class="link text-sm" target="_self">更新日志</a>
                 <a href="/about.html" class="link text-sm" target="_self">关于</a>
                 <a href="/join.html" class="link text-sm" target="_self">加入我们</a>
-                <a href="https://liangdun.top/tools.html" rel="noopener" class="link text-sm">工具站</a>
+                <a href="https://liangdun.top/tools.html" class="link text-sm" target="_blank" rel="noopener">工具站</a>
+                <a href="https://liangdun.wemebabo57.workers.dev/" class="link text-sm" target="_blank" rel="noopener">国际站</a>
             </nav>
             <button type="button" id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-neutral-700 hover:bg-neutral-100 kbd-focus" aria-label="打开菜单" aria-expanded="false">
                 <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
@@ -245,11 +247,13 @@
     <div id="mobileMenu" class="md:hidden hidden bg-white border-b border-neutral-200 fixed top-14 left-0 right-0 z-[var(--z-header)] shadow-md">
         <nav class="flex flex-col py-2">
             <a href="/index.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">首页</a>
-            <a href="/download.html" class="px-6 py-3 text-sm text-neutral-900 font-medium bg-neutral-50 border-b border-neutral-100" target="_self">下载</a>
+            <a href="/index.html#features" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">产品介绍</a>
+            <a href="/download.html" class="px-6 py-3 text-sm text-neutral-900 font-medium bg-neutral-50 border-b border-neutral-100" target="_self" aria-current="page">下载</a>
             <a href="/changelog.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">更新日志</a>
             <a href="/about.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">关于</a>
             <a href="/join.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">加入我们</a>
-            <a href="https://liangdun.top/tools.html" rel="noopener" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50">工具站</a>
+            <a href="https://liangdun.top/tools.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_blank" rel="noopener">工具站</a>
+            <a href="https://liangdun.wemebabo57.workers.dev/" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50" target="_blank" rel="noopener">国际站</a>
         </nav>
     </div>
 
@@ -260,7 +264,7 @@
             <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-14 pb-8 sm:pt-20 sm:pb-10 relative z-10">
                 <div class="text-center scroll-reveal">
                     <p class="section-title mb-3">下载中心</p>
-                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-neutral-900 tracking-tight mb-4">
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-neutral-900 tracking-tight leading-[1.15] mb-4">
                         选择适合你的版本
                     </h1>
                     <p class="text-base sm:text-lg text-neutral-500 max-w-lg mx-auto leading-relaxed">
@@ -314,7 +318,7 @@
                                     <i data-lucide="download" class="w-4 h-4"></i>
                                     <span>主链接下载</span>
                                 </a>
-                                <a href="https://pan.lansod.cn/f/RXBuD/liangdun6.5setup.exe" rel="noopener" class="btn-secondary w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg text-sm font-medium kbd-focus">
+                                <a href="https://pan.lansod.cn/f/7B9hq/liangdun6.5setup.exe" rel="noopener" class="btn-secondary w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg text-sm font-medium kbd-focus">
                                     <i data-lucide="server" class="w-4 h-4"></i>
                                     <span>备用链接下载</span>
                                 </a>
@@ -375,7 +379,7 @@
                             <div class="icon-box w-11 h-11 rounded-lg flex items-center justify-center">
                                 <i data-lucide="shield-check" class="w-5 h-5"></i>
                             </div>
-                            <span class="text-xs text-neutral-400 inline-flex items-center gap-1">
+                            <span class="text-xs text-neutral-500 inline-flex items-center gap-1">
                                 <i data-lucide="history" class="w-3 h-3"></i>
                                 旧版
                             </span>
@@ -396,7 +400,7 @@
                             <div class="icon-box w-11 h-11 rounded-lg flex items-center justify-center">
                                 <i data-lucide="shield" class="w-5 h-5"></i>
                             </div>
-                            <span class="text-xs text-neutral-400 inline-flex items-center gap-1">
+                            <span class="text-xs text-neutral-500 inline-flex items-center gap-1">
                                 <i data-lucide="history" class="w-3 h-3"></i>
                                 旧版
                             </span>
@@ -451,7 +455,7 @@
                                 <span>高速网盘下载</span>
                             </a>
                         </div>
-                        <p class="text-xs text-neutral-400 mt-3 text-center flex items-center justify-center gap-1">
+                        <p class="text-xs text-neutral-500 mt-3 text-center flex items-center justify-center gap-1">
                             <i data-lucide="lock" class="w-3 h-3"></i>
                             <span>网盘提取密码：</span>
                             <span class="font-mono text-neutral-600">75sd</span>
@@ -498,7 +502,7 @@
                                 <span>网盘2下载</span>
                             </a>
                         </div>
-                        <p class="text-xs text-neutral-400 mt-3 text-center flex items-center justify-center gap-1">
+                        <p class="text-xs text-neutral-500 mt-3 text-center flex items-center justify-center gap-1">
                             <i data-lucide="lock" class="w-3 h-3"></i>
                             <span>网盘提取密码：</span>
                             <span class="font-mono text-neutral-600">6f0s</span>
@@ -522,7 +526,7 @@
                             <div class="icon-box w-11 h-11 rounded-lg flex items-center justify-center">
                                 <i data-lucide="stethoscope" class="w-5 h-5"></i>
                             </div>
-                            <span class="text-xs text-neutral-400 inline-flex items-center gap-1">
+                            <span class="text-xs text-neutral-500 inline-flex items-center gap-1">
                                 <i data-lucide="clock" class="w-3 h-3"></i>
                                 即将开放
                             </span>
@@ -554,35 +558,35 @@
                     <div class="divide-y divide-neutral-100">
                         <div class="detail-row flex items-center justify-between px-6 py-4">
                             <div class="flex items-center gap-3">
-                                <i data-lucide="monitor-smartphone" class="w-4 h-4 text-neutral-400"></i>
+                                <i data-lucide="monitor-smartphone" class="w-4 h-4 text-neutral-500"></i>
                                 <span class="text-sm text-neutral-500">操作系统</span>
                             </div>
                             <span class="text-sm font-medium text-neutral-900 tabular-nums">Windows 7 / 8 / 10 / 11（64位）</span>
                         </div>
                         <div class="detail-row flex items-center justify-between px-6 py-4">
                             <div class="flex items-center gap-3">
-                                <i data-lucide="cpu" class="w-4 h-4 text-neutral-400"></i>
+                                <i data-lucide="cpu" class="w-4 h-4 text-neutral-500"></i>
                                 <span class="text-sm text-neutral-500">处理器</span>
                             </div>
                             <span class="text-sm font-medium text-neutral-900 tabular-nums">1 GHz 或更快</span>
                         </div>
                         <div class="detail-row flex items-center justify-between px-6 py-4">
                             <div class="flex items-center gap-3">
-                                <i data-lucide="memory-stick" class="w-4 h-4 text-neutral-400"></i>
+                                <i data-lucide="memory-stick" class="w-4 h-4 text-neutral-500"></i>
                                 <span class="text-sm text-neutral-500">内存</span>
                             </div>
                             <span class="text-sm font-medium text-neutral-900 tabular-nums">512 MB RAM（最低）</span>
                         </div>
                         <div class="detail-row flex items-center justify-between px-6 py-4">
                             <div class="flex items-center gap-3">
-                                <i data-lucide="hard-drive" class="w-4 h-4 text-neutral-400"></i>
+                                <i data-lucide="hard-drive" class="w-4 h-4 text-neutral-500"></i>
                                 <span class="text-sm text-neutral-500">磁盘空间</span>
                             </div>
                             <span class="text-sm font-medium text-neutral-900 tabular-nums">200 MB 可用空间</span>
                         </div>
                         <div class="detail-row flex items-center justify-between px-6 py-4">
                             <div class="flex items-center gap-3">
-                                <i data-lucide="wifi" class="w-4 h-4 text-neutral-400"></i>
+                                <i data-lucide="wifi" class="w-4 h-4 text-neutral-500"></i>
                                 <span class="text-sm text-neutral-500">网络</span>
                             </div>
                             <span class="text-sm font-medium text-neutral-900">病毒库更新需要联网</span>
@@ -662,7 +666,7 @@
                     </div>
                     <div class="bg-neutral-50 border border-neutral-200 rounded-lg p-4 font-mono text-xs sm:text-sm text-neutral-700 break-all tabular-nums leading-relaxed">
                         <span class="text-neutral-500 select-none">SHA256&nbsp;(&nbsp;liangdun6.5setup.exe&nbsp;)&nbsp;=</span><br>
-                        <code class="text-neutral-900">5692d3a7f8ff61cf12a2100834b419c2d2e23b6b293e33d3d1d24e4776eef83f</code>
+                        <code class="text-neutral-900">ec662dc9176cf630233a5eda9bca55248922c04dc7f76b40d08c628e2362454e</code>
                     </div>
                     <div class="mt-4 flex items-center gap-2 text-xs text-neutral-500">
                         <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
@@ -680,38 +684,38 @@
                             <i data-lucide="fingerprint" class="w-5 h-5 text-neutral-700"></i>
                             <h3 class="text-base font-semibold text-neutral-900">SHA-256 校验码</h3>
                         </div>
-                        <span class="text-xs text-neutral-400 inline-flex items-center gap-1">
+                        <span class="text-xs text-neutral-500 inline-flex items-center gap-1">
                             <i data-lucide="badge-check" class="w-3 h-3"></i>
                             量盾安全中心 6.4 · 历史版本
                         </span>
                     </div>
                     <div class="bg-neutral-50 border border-neutral-200 rounded-lg p-4 font-mono text-xs sm:text-sm text-neutral-700 break-all tabular-nums leading-relaxed">
-                        <span class="text-neutral-400 select-none">SHA256&nbsp;(&nbsp;liangdun6.4setup.exe&nbsp;)&nbsp;=</span><br>
+                        <span class="text-neutral-500 select-none">SHA256&nbsp;(&nbsp;liangdun6.4setup.exe&nbsp;)&nbsp;=</span><br>
                         <span class="text-neutral-900">284180353eb16be0321c20ae7b7d40781dd4c15d00dea24dcb78456d4f4b98d5</span>
                     </div>
                     <div class="mt-4 bg-neutral-50 border border-neutral-200 rounded-lg p-4 font-mono text-xs sm:text-sm text-neutral-700 break-all tabular-nums leading-relaxed">
-                        <span class="text-neutral-400 select-none">SHA256&nbsp;(&nbsp;LiangDunSecurity.exe&nbsp;主控程序&nbsp;)&nbsp;=</span><br>
+                        <span class="text-neutral-500 select-none">SHA256&nbsp;(&nbsp;LiangDunSecurity.exe&nbsp;主控程序&nbsp;)&nbsp;=</span><br>
                         <span class="text-neutral-900">6591a6f85c3aac6f32bb7b9f654685a771e1994b15d23fd59885976c1b6612ab</span>
                     </div>
                     <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-neutral-500">
                         <div class="flex items-center gap-2">
-                            <i data-lucide="file-box" class="w-3.5 h-3.5 text-neutral-400"></i>
+                            <i data-lucide="file-box" class="w-3.5 h-3.5 text-neutral-500"></i>
                             <span>文件名：liangdun6.4setup.exe</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <i data-lucide="scale" class="w-3.5 h-3.5 text-neutral-400"></i>
+                            <i data-lucide="scale" class="w-3.5 h-3.5 text-neutral-500"></i>
                             <span>文件大小：200 - 300 MB</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <i data-lucide="calendar-clock" class="w-3.5 h-3.5 text-neutral-400"></i>
+                            <i data-lucide="calendar-clock" class="w-3.5 h-3.5 text-neutral-500"></i>
                             <span>构建时间：2026-09-02</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <i data-lucide="badge-check" class="w-3.5 h-3.5 text-neutral-400"></i>
+                            <i data-lucide="badge-check" class="w-3.5 h-3.5 text-neutral-500"></i>
                             <span>数字签名：tanf</span>
                         </div>
                     </div>
-                    <div class="mt-5 pt-5 border-t border-neutral-100 flex items-start gap-2 text-xs text-neutral-400 leading-relaxed">
+                    <div class="mt-5 pt-5 border-t border-neutral-100 flex items-start gap-2 text-xs text-neutral-500 leading-relaxed">
                         <i data-lucide="info" class="w-3.5 h-3.5 flex-shrink-0 mt-0.5"></i>
                         <p>可使用 <span class="font-mono text-neutral-600">certutil -hashfile 文件名 SHA256</span> 命令在 Windows 中计算并比对校验值，确保文件完整无误。</p>
                     </div>
@@ -748,7 +752,7 @@
     </main>
 
     <footer class="border-t border-neutral-200 bg-white">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-20 sm:pb-6">
             <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
                 <p class="text-center text-sm text-neutral-500">量盾安全软件 © 2026 版权所有</p>
                 <div class="flex items-center gap-4 text-sm text-neutral-500 flex-wrap justify-center">
@@ -850,5 +854,5 @@
     </script>
 
 
-    <script src="/assets/ui.js?v=6.5.0"></script>
+    <script src="/assets/ui.js?v=6.5.1"></script>
 </body></html>

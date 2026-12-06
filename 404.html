@@ -138,7 +138,7 @@
         }
     </style>
     <link rel="icon" href="/favicon.png" type="image/png">
-    <link rel="stylesheet" href="/assets/ui.css">
+    <link rel="stylesheet" href="/assets/ui.css?v=6.5.1">
     <script>
         (function () {
             var d = document.documentElement;
@@ -149,7 +149,7 @@
         })();
     </script>
 </head>
-<body class="bg-white font-sans text-slate-800">
+<body class="bg-white font-sans text-neutral-800">
 
     <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
 
@@ -168,17 +168,21 @@
     </div>
 
     <!-- 固定导航 —— 与官网完全一致 -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-neutral-100">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
             <a href="./" class="flex items-center gap-2 sm:gap-3 group">
                 <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-sm font-semibold text-neutral-900 tracking-tight">量盾安全软件</span>
             </a>
-            <nav class="hidden sm:flex items-center gap-6 md:gap-8">
-                <a href="./#features" class="text-sm text-slate-500 hover:text-brand-600 transition-colors">产品介绍</a>
-                <a href="./#details" class="text-sm text-slate-500 hover:text-brand-600 transition-colors">功能详情</a>
-                <a href="./#support" class="text-sm text-slate-500 hover:text-brand-600 transition-colors">支持</a>
-                <a href="./#download" class="text-sm text-slate-500 hover:text-brand-600 transition-colors">下载</a>
+            <nav class="hidden md:flex items-center gap-5 lg:gap-7">
+                <a href="/index.html" class="link text-sm" target="_self">首页</a>
+                <a href="/index.html#features" class="link text-sm" target="_self">产品介绍</a>
+                <a href="/download.html" class="link text-sm" target="_self">下载</a>
+                <a href="/changelog.html" class="link text-sm" target="_self">更新日志</a>
+                <a href="/about.html" class="link text-sm" target="_self">关于</a>
+                <a href="/join.html" class="link text-sm" target="_self">加入我们</a>
+                <a href="https://liangdun.top/tools.html" class="link text-sm" target="_blank" rel="noopener">工具站</a>
+                <a href="https://liangdun.wemebabo57.workers.dev/" class="link text-sm" target="_blank" rel="noopener">国际站</a>
             </nav>
             <button type="button" id="mobileMenuToggle" class="sm:hidden inline-flex items-center justify-center w-11 h-11 -mr-1 rounded-md text-neutral-700 hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
                 <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
@@ -188,11 +192,14 @@
 
     <div id="mobileMenu" class="sm:hidden hidden bg-white border-b border-neutral-200 fixed top-14 left-0 right-0 z-50 shadow-md">
         <nav class="flex flex-col py-2">
-            <a href="./#features" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">产品介绍</a>
-            <a href="./#details" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">功能详情</a>
-            <a href="./#support" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">支持</a>
-            <a href="./#download" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">下载</a>
-            <a href="./" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50">首页</a>
+            <a href="/index.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">首页</a>
+            <a href="/index.html#features" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">产品介绍</a>
+            <a href="/download.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">下载</a>
+            <a href="/changelog.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">更新日志</a>
+            <a href="/about.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">关于</a>
+            <a href="/join.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">加入我们</a>
+            <a href="https://liangdun.top/tools.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_blank" rel="noopener">工具站</a>
+            <a href="https://liangdun.wemebabo57.workers.dev/" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50" target="_blank" rel="noopener">国际站</a>
         </nav>
     </div>
 
@@ -206,16 +213,16 @@
                 
                 <!-- 404 大卡片 —— 模仿官网卡片质感 -->
                 <div class="fade-in text-center">
-                    <div class="feature-card bg-white rounded-3xl border border-slate-200/80 p-8 sm:p-12 shadow-sm">
+                    <div class="feature-card bg-white rounded-3xl border border-neutral-200/80 p-8 sm:p-12 shadow-sm">
                         <!-- 404 大号显示 -->
                         <div class="mb-4 flex justify-center">
                             <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-brand-50 flex items-center justify-center">
                                 <i data-lucide="file-question" class="w-10 h-10 sm:w-12 sm:h-12 text-brand-500"></i>
                             </div>
                         </div>
-                        <h1 class="text-6xl sm:text-7xl lg:text-8xl font-bold text-slate-900 tracking-tight mb-3">404</h1>
-                        <p class="text-lg sm:text-xl text-slate-500 font-light mb-2">页面未找到</p>
-                        <p class="text-sm text-slate-400 max-w-md mx-auto mb-8">
+                        <h1 class="text-6xl sm:text-7xl lg:text-8xl font-semibold text-neutral-900 tracking-tight leading-none mb-3">404</h1>
+                        <p class="text-lg sm:text-xl text-neutral-500 font-light mb-2">页面未找到</p>
+                        <p class="text-sm text-neutral-500 max-w-md mx-auto mb-8">
                             您访问的地址可能已失效、输入错误，或者页面暂时不可用。
                         </p>
                         
@@ -234,7 +241,7 @@
                                 下载中心
                             </a>
                         </div>
-                        <p class="text-xs text-slate-400 mt-6">
+                        <p class="text-xs text-neutral-500 mt-6">
                             或通过下方邮箱直接联系我们
                         </p>
                     </div>
@@ -243,36 +250,36 @@
                 <!-- 联系支持卡片 (完全复用官网风格，并确保邮箱可见) -->
                 <div id="contact-support" class="mt-10 fade-in fade-in-delay-1">
                     <div class="max-w-2xl mx-auto">
-                        <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8">
+                        <div class="feature-card bg-white rounded-2xl border border-neutral-200/80 p-6 sm:p-8">
                             <div class="flex items-start gap-4 mb-5">
                                 <div class="w-11 h-11 rounded-xl bg-brand-50 flex items-center justify-center flex-shrink-0">
                                     <i data-lucide="headset" class="w-5 h-5 text-brand-500"></i>
                                 </div>
                                 <div>
-                                    <h3 class="text-base font-semibold text-slate-900 mb-1">联系我们 · 支持邮箱</h3>
-                                    <p class="text-sm text-slate-400">遇到问题或想反馈？直接发送邮件，我们尽快回复</p>
+                                    <h3 class="text-base font-semibold text-neutral-900 mb-1">联系我们 · 支持邮箱</h3>
+                                    <p class="text-sm text-neutral-500">遇到问题或想反馈？直接发送邮件，我们尽快回复</p>
                                 </div>
                             </div>
                             <div class="space-y-3">
                                 <!-- 主邮箱 -->
-                                <div class="flex items-center gap-3 p-3 bg-slate-50/60 rounded-xl border border-slate-100">
+                                <div class="flex items-center gap-3 p-3 bg-neutral-50/60 rounded-xl border border-neutral-100">
                                     <i data-lucide="at-sign" class="w-4 h-4 text-brand-500 flex-shrink-0"></i>
-                                    <span class="text-sm text-slate-600 hidden sm:inline">主邮箱：</span>
+                                    <span class="text-sm text-neutral-600 hidden sm:inline">主邮箱：</span>
                                     <a href="mailto:support@liangdun.top" class="text-sm text-brand-600 font-medium hover:underline break-all">
                                         support@liangdun.top
                                     </a>
-                                    <span class="text-xs text-slate-400 ml-auto hidden sm:block">(推荐)</span>
+                                    <span class="text-xs text-neutral-500 ml-auto hidden sm:block">(推荐)</span>
                                 </div>
                                 <!-- 备用邮箱 -->
-                                <div class="flex items-center gap-3 p-3 bg-slate-50/60 rounded-xl border border-slate-100">
+                                <div class="flex items-center gap-3 p-3 bg-neutral-50/60 rounded-xl border border-neutral-100">
                                     <i data-lucide="mail-plus" class="w-4 h-4 text-brand-500 flex-shrink-0"></i>
-                                    <span class="text-sm text-slate-600 hidden sm:inline">备用邮箱：</span>
+                                    <span class="text-sm text-neutral-600 hidden sm:inline">备用邮箱：</span>
                                     <a href="mailto:LDefender@kslinmeng.cn" class="text-sm text-brand-600 font-medium hover:underline break-all">
                                         LDefender@kslinmeng.cn
                                     </a>
                                 </div>
                             </div>
-                            <div class="mt-5 flex items-start gap-3 text-xs text-slate-400 border-t pt-4">
+                            <div class="mt-5 flex items-start gap-3 text-xs text-neutral-500 border-t pt-4">
                                 <i data-lucide="info" class="w-3.5 h-3.5 mt-0.5 flex-shrink-0"></i>
                                 <span>如果遇到404错误频繁出现，请告知我们具体链接，我们会及时修复。</span>
                             </div>
@@ -283,13 +290,13 @@
                 <!-- 补充快速链接 (增强官方站感) -->
                 <div class="mt-8 text-center fade-in fade-in-delay-2">
                     <div class="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm">
-                        <a href="./#features" class="text-slate-500 hover:text-brand-600 transition-colors flex items-center gap-1.5">
+                        <a href="./#features" class="text-neutral-500 hover:text-brand-600 transition-colors flex items-center gap-1.5">
                             <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>产品介绍
                         </a>
-                        <a href="./#details" class="text-slate-500 hover:text-brand-600 transition-colors flex items-center gap-1.5">
+                        <a href="./#details" class="text-neutral-500 hover:text-brand-600 transition-colors flex items-center gap-1.5">
                             <i data-lucide="list-checks" class="w-3.5 h-3.5"></i>功能详情
                         </a>
-                        <a href="https://github.com/wemebabo57-a11y/LIANDUN" class="text-slate-500 hover:text-brand-600 transition-colors flex items-center gap-1.5" rel="noopener">
+                        <a href="https://github.com/wemebabo57-a11y/LIANDUN" class="text-neutral-500 hover:text-brand-600 transition-colors flex items-center gap-1.5" rel="noopener">
                             <i data-lucide="github" class="w-3.5 h-3.5"></i>GitHub
                         </a>
                     </div>
@@ -299,15 +306,15 @@
 
         <!-- 简洁分割线 -->
         <div class="max-w-5xl mx-auto px-4 sm:px-6">
-            <div class="border-t border-slate-100"></div>
+            <div class="border-t border-neutral-100"></div>
         </div>
 
         <!-- 再次强调下载 (与官网底部引导类似，但更轻量) -->
         <section class="py-12 sm:py-16">
             <div class="max-w-5xl mx-auto px-4 sm:px-6">
-                <div class="bg-slate-50/80 rounded-2xl border border-slate-100 py-8 sm:py-10 px-4 sm:px-6 text-center fade-in fade-in-delay-3">
-                    <h3 class="text-lg font-semibold text-slate-900 mb-2">找不到想要的页面？试试量盾安全工具</h3>
-                    <p class="text-sm text-slate-400 mb-6">轻量 · 本地 · 无广告</p>
+                <div class="bg-neutral-50/80 rounded-2xl border border-neutral-100 py-8 sm:py-10 px-4 sm:px-6 text-center fade-in fade-in-delay-3">
+                    <h3 class="text-lg font-semibold text-neutral-900 mb-2">找不到想要的页面？试试量盾安全工具</h3>
+                    <p class="text-sm text-neutral-500 mb-6">轻量 · 本地 · 无广告</p>
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
                         <a href="https://liangdundist.cn-nb2.rains3.com/liangdun6.5setup.exe" class="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-medium" rel="noopener">
                             <i data-lucide="download" class="w-4 h-4"></i>
@@ -324,11 +331,11 @@
     </main>
 
     <!-- 底部版权 (与官网一致，并包含联系入口) -->
-    <footer class="border-t border-slate-100">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8">
+    <footer class="border-t border-neutral-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-20 sm:pb-6">
             <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
-                <p class="text-center text-sm text-slate-400">量盾安全软件 © 2026 版权所有</p>
-                <div class="flex items-center gap-5 text-sm text-slate-400">
+                <p class="text-center text-sm text-neutral-500">量盾安全软件 © 2026 版权所有</p>
+                <div class="flex items-center gap-5 text-sm text-neutral-500">
                     <a href="mailto:support@liangdun.top" class="hover:text-brand-600 transition-colors flex items-center gap-1.5">
                         <i data-lucide="mail" class="w-3.5 h-3.5"></i>
                         <span class="hidden sm:inline">联系支持</span>
@@ -339,9 +346,9 @@
             </div>
             <!-- 移动端额外邮箱展示（确保可见） -->
             <div class="sm:hidden mt-4 text-center">
-                <div class="text-xs text-slate-400 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+                <div class="text-xs text-neutral-500 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
                     <span>📧 support@liangdun.top</span>
-                    <span class="w-1 h-1 rounded-full bg-slate-300 hidden xs:block"></span>
+                    <span class="w-1 h-1 rounded-full bg-neutral-300 hidden xs:block"></span>
                     <span>📧 LDefender@kslinmeng.cn</span>
                 </div>
             </div>
@@ -377,6 +384,6 @@
             });
         })();
     </script>
-    <script src="/assets/ui.js?v=6.5.0"></script>
+    <script src="/assets/ui.js?v=6.5.1"></script>
 </body>
 </html>

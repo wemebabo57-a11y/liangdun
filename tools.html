@@ -417,7 +417,7 @@
     </style>
     <style>html { scroll-padding-top: 72px; }</style>
     <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
-    <link rel="stylesheet" href="/assets/ui.css">
+    <link rel="stylesheet" href="/assets/ui.css?v=6.5.1">
     <script>
         (function () {
             var d = document.documentElement;
@@ -428,7 +428,7 @@
         })();
     </script>
 </head>
-<body class="bg-white font-sans text-slate-800">
+<body class="bg-white font-sans text-neutral-800">
 
     <a class="skip-link" href="#main" target="_self">跳到主要内容</a>
 
@@ -450,19 +450,21 @@
     <div class="scroll-progress" id="scrollProgress"></div>
 
     <!-- 顶部导航 -->
-    <header class="fixed top-0 left-0 right-0 z-[var(--z-header)] bg-white/85 backdrop-blur-xl border-b border-slate-100/80">
+    <header class="fixed top-0 left-0 right-0 z-[var(--z-header)] bg-white/85 backdrop-blur-xl border-b border-neutral-100/80">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
             <a href="#" class="flex items-center gap-2 sm:gap-3 group">
                 <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-sm font-semibold text-neutral-900 tracking-tight">量盾工具站</span>
             </a>
-            <nav class="hidden md:flex items-center gap-6 lg:gap-8">
-                <a href="#tools" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors">工具集</a>
-                <a href="/index.html" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors" target="_self">首页</a>
-                <a href="/download.html" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors" target="_self">下载</a>
-                <a href="/changelog.html" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors" target="_self">更新日志</a>
-                <a href="/about.html" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors" target="_self">关于</a>
-                <a href="#support" class="nav-link text-sm text-slate-500 hover:text-brand-600 transition-colors">支持</a>
+            <nav class="hidden md:flex items-center gap-5 lg:gap-7">
+                <a href="/index.html" class="link text-sm" target="_self">首页</a>
+                <a href="/index.html#features" class="link text-sm" target="_self">产品介绍</a>
+                <a href="/download.html" class="link text-sm" target="_self">下载</a>
+                <a href="/changelog.html" class="link text-sm" target="_self">更新日志</a>
+                <a href="/about.html" class="link text-sm" target="_self">关于</a>
+                <a href="/join.html" class="link text-sm" target="_self">加入我们</a>
+                <a href="https://liangdun.top/tools.html" class="link text-sm nav-active" target="_blank" rel="noopener" aria-current="page">工具站</a>
+                <a href="https://liangdun.wemebabo57.workers.dev/" class="link text-sm" target="_blank" rel="noopener">国际站</a>
             </nav>
             <button type="button" id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 -mr-1 rounded-md text-neutral-700 hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
                 <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
@@ -472,12 +474,14 @@
 
     <div id="mobileMenu" class="md:hidden hidden bg-white border-b border-neutral-200 fixed top-14 left-0 right-0 z-[var(--z-header)] shadow-md">
         <nav class="flex flex-col py-2">
-            <a href="#tools" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100">工具集</a>
             <a href="/index.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">首页</a>
+            <a href="/index.html#features" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">产品介绍</a>
             <a href="/download.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">下载</a>
             <a href="/changelog.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">更新日志</a>
             <a href="/about.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">关于</a>
-            <a href="#support" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50">支持</a>
+            <a href="/join.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">加入我们</a>
+            <a href="https://liangdun.top/tools.html" class="px-6 py-3 text-sm text-neutral-900 font-medium bg-neutral-50 border-b border-neutral-100" target="_blank" rel="noopener" aria-current="page">工具站</a>
+            <a href="https://liangdun.wemebabo57.workers.dev/" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50" target="_blank" rel="noopener">国际站</a>
         </nav>
     </div>
 
@@ -488,13 +492,13 @@
                 <div class="text-center fade-in">
                     <div class="flex items-center justify-center gap-3 mb-6">
                         <div class="logo-glow inline-block">
-                            <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾工具站" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl shadow-lg shadow-brand-500/20 object-contain relative z-10" decoding="async">
+                            <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾工具站" width="64" height="64" class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl shadow-lg shadow-brand-500/20 object-contain relative z-10" decoding="async">
                         </div>
                     </div>
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight leading-tight mb-4">
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-neutral-900 tracking-tight leading-[1.15] mb-4">
                         量盾工具站
                     </h1>
-                    <p class="text-lg sm:text-xl text-slate-400 font-light max-w-xl mx-auto leading-relaxed px-2">
+                    <p class="text-lg sm:text-xl text-neutral-500 font-light max-w-xl mx-auto leading-relaxed px-2">
                         轻量 · 纯粹 · 即开即用
                     </p>
                     <div class="mt-5 flex justify-center gap-2">
@@ -503,12 +507,7 @@
                     </div>
                 </div>
 
-                <div class="mt-10 sm:mt-12 mb-2 fade-in fade-in-delay-1">
-                    <div class="rounded-2xl border border-slate-200/80 bg-white/40 backdrop-blur-sm p-6 text-center shadow-sm">
-                        <i data-lucide="wrench" class="w-10 h-10 text-brand-300 mx-auto mb-2"></i>
-                        <p class="text-sm text-slate-400 font-mono">工具站 · 模块化设计 | 持续迭代强大能力</p>
-                    </div>
-                </div>
+
             </div>
         </section>
 
@@ -516,22 +515,22 @@
         <section id="tools" class="py-16 sm:py-24">
             <div class="max-w-5xl mx-auto px-4 sm:px-6">
                 <div class="text-center mb-12 sm:mb-14 scroll-reveal">
-                    <h2 class="text-2xl sm:text-3xl font-semibold text-slate-900 tracking-tight mb-3">量盾工具集</h2>
-                    <p class="text-slate-400 text-base">模块化工具箱 · 持续丰富中</p>
+                    <h2 class="text-2xl sm:text-3xl font-semibold text-neutral-900 tracking-tight mb-3">量盾工具集</h2>
+                    <p class="text-neutral-500 text-base">模块化工具箱 · 持续丰富中</p>
                     <div class="w-16 h-0.5 bg-brand-200 mx-auto mt-3 rounded-full"></div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
                     <!-- 工具卡片 1 : 系统工具箱 -->
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 scroll-reveal">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-7 scroll-reveal">
                         <div class="flex items-center justify-between mb-4">
                             <div class="icon-box w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center">
                                 <i data-lucide="cpu" class="w-6 h-6 text-brand-500"></i>
                             </div>
-                            <span class="text-[10px] font-mono text-slate-300 tabular-nums">v0.1</span>
+                            <span class="text-xs font-medium text-neutral-500 tabular-nums">v0.1</span>
                         </div>
-                        <h3 class="text-lg font-semibold text-slate-800 mb-2">量盾·系统工具箱</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        <h3 class="text-lg font-semibold text-neutral-800 mb-2">量盾·系统工具箱</h3>
+                        <p class="text-sm text-neutral-500 leading-relaxed mb-5">
                             系统优化工具集<br>
                             能力预热中，敬请期待深度功能。
                         </p>
@@ -546,15 +545,15 @@
                     </div>
 
                     <!-- 工具卡片 2 : 隐私清道夫 -->
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 scroll-reveal">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-7 scroll-reveal">
                         <div class="flex items-center justify-between mb-4">
                             <div class="icon-box w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center">
                                 <i data-lucide="shield-check" class="w-6 h-6 text-brand-500"></i>
                             </div>
-                            <span class="text-[10px] font-mono text-slate-300">规划中</span>
+                            <span class="text-xs font-medium text-neutral-500">规划中</span>
                         </div>
-                        <h3 class="text-lg font-semibold text-slate-800 mb-2">量盾·隐私清道夫</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        <h3 class="text-lg font-semibold text-neutral-800 mb-2">量盾·隐私清道夫</h3>
+                        <p class="text-sm text-neutral-500 leading-relaxed mb-5">
                             隐私保护模块<br>
                             即将注入完整防护逻辑，敬请期待。
                         </p>
@@ -569,15 +568,15 @@
                     </div>
 
                     <!-- 工具卡片 3 : 启动管家 -->
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 scroll-reveal">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-7 scroll-reveal">
                         <div class="flex items-center justify-between mb-4">
                             <div class="icon-box w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center">
                                 <i data-lucide="zap" class="w-6 h-6 text-brand-500"></i>
                             </div>
-                            <span class="text-[10px] font-mono text-slate-300">筹备</span>
+                            <span class="text-xs font-medium text-neutral-500">筹备</span>
                         </div>
-                        <h3 class="text-lg font-semibold text-slate-800 mb-2">量盾·启动管家</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        <h3 class="text-lg font-semibold text-neutral-800 mb-2">量盾·启动管家</h3>
+                        <p class="text-sm text-neutral-500 leading-relaxed mb-5">
                             启动项管理模块<br>
                             性能优化组件，即将上线。
                         </p>
@@ -592,15 +591,15 @@
                     </div>
 
                     <!-- 工具卡片 4 : 网络诊断仪 (已激活真实内容) -->
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 scroll-reveal">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-7 scroll-reveal">
                         <div class="flex items-center justify-between mb-4">
                             <div class="icon-box w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center overflow-hidden">
                                 <img src="https://1850287558.v.123pan.cn/1850287558/53933225" alt="网络诊断仪" width="40" height="40" loading="lazy" class="w-10 h-10 rounded-lg object-contain" decoding="async">
                             </div>
-                            <span class="text-[10px] font-mono text-slate-300 tabular-nums">v1.0</span>
+                            <span class="text-xs font-medium text-neutral-500 tabular-nums">v1.0</span>
                         </div>
-                        <h3 class="text-lg font-semibold text-slate-800 mb-2">量盾·网络诊断仪</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        <h3 class="text-lg font-semibold text-neutral-800 mb-2">量盾·网络诊断仪</h3>
+                        <p class="text-sm text-neutral-500 leading-relaxed mb-5">
                             全面的网络连接检测工具<br>
                             WiFi状态诊断与安全扫描，快速定位网络问题。
                         </p>
@@ -615,15 +614,15 @@
                     </div>
 
                     <!-- 工具卡片 5 : 文件分析器 -->
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 scroll-reveal">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-7 scroll-reveal">
                         <div class="flex items-center justify-between mb-4">
                             <div class="icon-box w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center">
                                 <i data-lucide="file-search" class="w-6 h-6 text-brand-500"></i>
                             </div>
-                            <span class="text-[10px] font-mono text-slate-300">开发中</span>
+                            <span class="text-xs font-medium text-neutral-500">开发中</span>
                         </div>
-                        <h3 class="text-lg font-semibold text-slate-800 mb-2">量盾·文件分析器</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        <h3 class="text-lg font-semibold text-neutral-800 mb-2">量盾·文件分析器</h3>
+                        <p class="text-sm text-neutral-500 leading-relaxed mb-5">
                             文件深度扫描模块<br>
                             元数据提取与安全分析工具。
                         </p>
@@ -638,15 +637,15 @@
                     </div>
 
                     <!-- 工具卡片 6 : 存储分析 -->
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 scroll-reveal">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-7 scroll-reveal">
                         <div class="flex items-center justify-between mb-4">
                             <div class="icon-box w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center">
                                 <i data-lucide="hard-drive" class="w-6 h-6 text-brand-500"></i>
                             </div>
-                            <span class="text-[10px] font-mono text-slate-300">规划中</span>
+                            <span class="text-xs font-medium text-neutral-500">规划中</span>
                         </div>
-                        <h3 class="text-lg font-semibold text-slate-800 mb-2">量盾·存储分析</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        <h3 class="text-lg font-semibold text-neutral-800 mb-2">量盾·存储分析</h3>
+                        <p class="text-sm text-neutral-500 leading-relaxed mb-5">
                             磁盘空间统计模块<br>
                             大文件管理与存储优化工具。
                         </p>
@@ -663,7 +662,7 @@
 
                 <!-- 说明条 -->
                 <div class="mt-12 text-center scroll-reveal">
-                    <div class="inline-flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-full px-5 py-2 text-xs text-slate-500">
+                    <div class="inline-flex items-center gap-2 bg-neutral-50 border border-neutral-200 rounded-full px-5 py-2 text-xs text-neutral-500">
                         <i data-lucide="square-code" class="w-3.5 h-3.5"></i>
                         <span>工具站持续迭代中 · 网络诊断仪已开放下载，更多工具即将上线</span>
                     </div>
@@ -679,16 +678,16 @@
         <section id="about" class="py-16 sm:py-24 section-alt">
             <div class="max-w-5xl mx-auto px-4 sm:px-6">
                 <div class="text-center mb-12 sm:mb-14 scroll-reveal">
-                    <h2 class="text-2xl sm:text-3xl font-semibold text-slate-900 tracking-tight mb-3">关于工具站</h2>
-                    <p class="text-slate-400 text-base">量盾生态 · 纯粹工具集合</p>
+                    <h2 class="text-2xl sm:text-3xl font-semibold text-neutral-900 tracking-tight mb-3">关于工具站</h2>
+                    <p class="text-neutral-500 text-base">量盾生态 · 纯粹工具集合</p>
                 </div>
 
                 <div class="max-w-3xl mx-auto scroll-reveal">
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 text-center">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-10 text-center">
                         <div class="flex justify-center mb-5">
                             <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾工具站" width="64" height="64" loading="lazy" class="w-16 h-16 rounded-xl shadow-md object-contain" decoding="async">
                         </div>
-                        <div class="space-y-4 text-sm text-slate-500 leading-relaxed">
+                        <div class="space-y-4 text-sm text-neutral-500 leading-relaxed">
                             <p>
                                 量盾工具站是量盾安全软件旗下的独立工具箱，致力于提供轻量、纯净、开箱即用的系统工具集合。
                             </p>
@@ -696,7 +695,7 @@
                                 每个工具均包含品牌Logo标识、功能介绍区域及「详情/下载」入口。
                                 网络诊断仪已率先开放下载，其余工具模块正在持续丰富中。
                             </p>
-                            <p class="text-slate-400 text-xs">
+                            <p class="text-neutral-500 text-xs">
                                 后续将逐步丰富各工具能力，保持量盾一贯的本地优先、不捆绑、无广告的设计哲学。
                             </p>
                         </div>
@@ -713,29 +712,29 @@
         <section id="support" class="py-16 sm:py-20">
             <div class="max-w-5xl mx-auto px-4 sm:px-6">
                 <div class="max-w-lg mx-auto scroll-reveal">
-                    <div class="feature-card bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8">
+                    <div class="feature-card bg-white rounded-xl border border-neutral-200/80 p-6 sm:p-8">
                         <div class="flex items-start gap-4 mb-5">
                             <div class="icon-box w-11 h-11 rounded-xl bg-brand-50 flex items-center justify-center flex-shrink-0">
                                 <i data-lucide="message-circle" class="w-5 h-5 text-brand-500"></i>
                             </div>
                             <div>
-                                <h3 class="text-base font-semibold text-slate-900 mb-1">联系与反馈</h3>
-                                <p class="text-sm text-slate-400">反馈通道</p>
+                                <h3 class="text-base font-semibold text-neutral-900 mb-1">联系与反馈</h3>
+                                <p class="text-sm text-neutral-500">反馈通道</p>
                             </div>
                         </div>
                         <div class="space-y-3">
-                            <div class="flex items-center gap-3 p-3 bg-slate-50/50 rounded-xl border border-slate-100">
-                                <i data-lucide="at-sign" class="w-4 h-4 text-slate-400 flex-shrink-0"></i>
-                                <span class="text-sm text-slate-500">工具站官方邮箱：</span>
-                                <span class="text-sm text-slate-400 font-mono">support@liangdun.top</span>
+                            <div class="flex items-center gap-3 p-3 bg-neutral-50/50 rounded-xl border border-neutral-100">
+                                <i data-lucide="at-sign" class="w-4 h-4 text-neutral-500 flex-shrink-0"></i>
+                                <span class="text-sm text-neutral-500">工具站官方邮箱：</span>
+                                <span class="text-sm text-neutral-500 font-mono">support@liangdun.top</span>
                             </div>
-                            <div class="flex items-center gap-3 p-3 bg-slate-50/50 rounded-xl border border-slate-100">
-                                <i data-lucide="clock" class="w-4 h-4 text-slate-400 flex-shrink-0"></i>
-                                <span class="text-sm text-slate-500">响应状态：</span>
-                                <span class="text-sm text-slate-400">正式反馈渠道稍后开放</span>
+                            <div class="flex items-center gap-3 p-3 bg-neutral-50/50 rounded-xl border border-neutral-100">
+                                <i data-lucide="clock" class="w-4 h-4 text-neutral-500 flex-shrink-0"></i>
+                                <span class="text-sm text-neutral-500">响应状态：</span>
+                                <span class="text-sm text-neutral-500">正式反馈渠道稍后开放</span>
                             </div>
                         </div>
-                        <p class="text-xs text-slate-400 mt-4 flex items-center gap-1.5 justify-center">
+                        <p class="text-xs text-neutral-500 mt-4 flex items-center gap-1.5 justify-center">
                             <i data-lucide="shield" class="w-3.5 h-3.5"></i>
                             量盾品牌 · 工具站
                         </p>
@@ -747,10 +746,10 @@
         <!-- 底部 CTA 区域 -->
         <section class="pb-16 sm:pb-24">
             <div class="max-w-5xl mx-auto px-4 sm:px-6">
-                <div class="rounded-2xl border border-slate-100 bg-gradient-to-br from-slate-50/80 to-white py-10 sm:py-12 px-4 sm:px-6 text-center scroll-reveal shadow-sm">
-                    <i data-lucide="tool" class="w-10 h-10 text-brand-400 mx-auto mb-3"></i>
-                    <h3 class="text-xl font-semibold text-slate-900 mb-2">量盾工具站 · 持续进化</h3>
-                    <p class="text-sm text-slate-400 mb-6">更多实用工具即将登场，网络诊断仪已可下载体验</p>
+                <div class="rounded-xl border border-neutral-100 bg-gradient-to-br from-neutral-50/80 to-white py-10 sm:py-12 px-4 sm:px-6 text-center scroll-reveal shadow-sm">
+                    <i data-lucide="wrench" class="w-10 h-10 text-brand-400 mx-auto mb-3"></i>
+                    <h3 class="text-xl font-semibold text-neutral-900 mb-2">量盾工具站 · 持续进化</h3>
+                    <p class="text-sm text-neutral-500 mb-6">更多实用工具即将登场，网络诊断仪已可下载体验</p>
                     <div class="flex flex-wrap items-center justify-center gap-3">
                         <button onclick="window.location.href='https://pf1.cn-nb1.rains3.com/wifi2.exe'" class="btn-primary inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-sm font-medium">
                             <i data-lucide="sparkles" class="w-4 h-4"></i> 下载网络诊断仪
@@ -759,7 +758,7 @@
                             <i data-lucide="notebook-text" class="w-4 h-4"></i> 了解更多
                         </button>
                     </div>
-                    <p class="text-xs text-slate-400 mt-5">© 量盾安全软件 · 工具站持续更新，网络诊断仪已开放下载</p>
+                    <p class="text-xs text-neutral-500 mt-5">© 量盾安全软件 · 工具站持续更新，网络诊断仪已开放下载</p>
                 </div>
             </div>
         </section>
@@ -769,11 +768,11 @@
     </main>
 
     <!-- 底部版权 -->
-    <footer class="border-t border-slate-100">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8">
+    <footer class="border-t border-neutral-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-20 sm:pb-6">
             <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
-                <p class="text-center text-sm text-slate-400">量盾工具站 · 轻量工具箱 © 2026 量盾安全软件</p>
-                <div class="flex items-center gap-4 text-sm text-slate-400">
+                <p class="text-center text-sm text-neutral-500">量盾工具站 · 轻量工具箱 © 2026 量盾安全软件</p>
+                <div class="flex items-center gap-4 text-sm text-neutral-500">
                     <a href="#support" class="hover:text-brand-600 transition-colors flex items-center gap-1">
                         <i data-lucide="mail" class="w-3.5 h-3.5"></i>
                         <span>反馈</span>
@@ -782,7 +781,7 @@
                     <a href="/download.html" class="hover:text-brand-600 transition-colors" target="_self">下载</a>
                     <a href="/changelog.html" class="hover:text-brand-600 transition-colors" target="_self">更新日志</a>
                     <a href="#tools" class="hover:text-brand-600 transition-colors">工具集</a>
-                    <span class="text-xs text-slate-300">| 持续迭代</span>
+                    <span class="text-xs text-neutral-500">| 持续迭代</span>
                 </div>
             </div>
         </div>
@@ -882,6 +881,6 @@
             });
         })();
     </script>
-    <script src="/assets/ui.js?v=6.5.0"></script>
+    <script src="/assets/ui.js?v=6.5.1"></script>
 </body>
 </html>

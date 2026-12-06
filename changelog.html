@@ -193,7 +193,7 @@
     <base target="_blank">
     <style>html { scroll-padding-top: 72px; }</style>
     <noscript><style>.scroll-reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
-    <link rel="stylesheet" href="/assets/ui.css">
+    <link rel="stylesheet" href="/assets/ui.css?v=6.5.1">
     <script>
         (function () {
             var d = document.documentElement;
@@ -229,13 +229,15 @@
                 <img src="https://cdn.jsdelivr.net/gh/wemebabo57-a11y/photos@main/tanf/20260801_123942_738b0291.jpg" alt="量盾安全软件" width="28" height="28" class="w-7 h-7 rounded-md flex-shrink-0 object-contain" decoding="async" fetchpriority="high">
                 <span class="text-sm font-semibold text-neutral-900">量盾安全软件</span>
             </a>
-            <nav class="hidden md:flex items-center gap-6">
+            <nav class="hidden md:flex items-center gap-5 lg:gap-7">
                 <a href="/index.html" class="link text-sm" target="_self">首页</a>
+                <a href="/index.html#features" class="link text-sm" target="_self">产品介绍</a>
                 <a href="/download.html" class="link text-sm" target="_self">下载</a>
-                <a href="/changelog.html" class="link text-sm nav-active" target="_self">更新日志</a>
+                <a href="/changelog.html" class="link text-sm nav-active" target="_self" aria-current="page">更新日志</a>
                 <a href="/about.html" class="link text-sm" target="_self">关于</a>
                 <a href="/join.html" class="link text-sm" target="_self">加入我们</a>
-                <a href="https://liangdun.top/tools.html" rel="noopener" class="link text-sm">工具站</a>
+                <a href="https://liangdun.top/tools.html" class="link text-sm" target="_blank" rel="noopener">工具站</a>
+                <a href="https://liangdun.wemebabo57.workers.dev/" class="link text-sm" target="_blank" rel="noopener">国际站</a>
             </nav>
             <button type="button" id="mobileMenuToggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-neutral-700 hover:bg-neutral-100 kbd-focus" aria-label="打开菜单" aria-expanded="false">
                 <span class="ld-menu-icon"><i data-lucide="menu" class="w-5 h-5"></i></span><span class="ld-close-icon"><i data-lucide="x" class="w-5 h-5"></i></span>
@@ -245,11 +247,13 @@
     <div id="mobileMenu" class="md:hidden hidden bg-white border-b border-neutral-200 fixed top-14 left-0 right-0 z-[var(--z-header)] shadow-md">
         <nav class="flex flex-col py-2">
             <a href="/index.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">首页</a>
+            <a href="/index.html#features" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">产品介绍</a>
             <a href="/download.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">下载</a>
-            <a href="/changelog.html" class="px-6 py-3 text-sm text-neutral-900 font-medium bg-neutral-50 border-b border-neutral-100" target="_self">更新日志</a>
+            <a href="/changelog.html" class="px-6 py-3 text-sm text-neutral-900 font-medium bg-neutral-50 border-b border-neutral-100" target="_self" aria-current="page">更新日志</a>
             <a href="/about.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">关于</a>
             <a href="/join.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_self">加入我们</a>
-            <a href="https://liangdun.top/tools.html" rel="noopener" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50">工具站</a>
+            <a href="https://liangdun.top/tools.html" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50 border-b border-neutral-100" target="_blank" rel="noopener">工具站</a>
+            <a href="https://liangdun.wemebabo57.workers.dev/" class="px-6 py-3 text-sm text-neutral-700 hover:bg-neutral-50" target="_blank" rel="noopener">国际站</a>
         </nav>
     </div>
 
@@ -260,7 +264,7 @@
             <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-14 pb-8 sm:pt-20 sm:pb-10 relative z-10">
                 <div class="text-center scroll-reveal">
                     <p class="section-title mb-3">更新日志</p>
-                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-neutral-900 tracking-tight mb-4">
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-neutral-900 tracking-tight leading-[1.15] mb-4">
                         每一次迭代，都为了更好
                     </h1>
                     <p class="text-base sm:text-lg text-neutral-500 max-w-lg mx-auto leading-relaxed">
@@ -299,7 +303,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.5.0 已重磅推出</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <time datetime="2026-11">2026-11</time>
                                 </div>
@@ -331,7 +335,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.4</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <span>2026-09</span>
                                 </div>
@@ -366,7 +370,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.2</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <span>2026-07</span>
                                 </div>
@@ -405,7 +409,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.1 Pro</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <span>2026-04</span>
                                 </div>
@@ -444,7 +448,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 6.0</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <span>2026-01</span>
                                 </div>
@@ -483,7 +487,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 5.2</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <span>2025-10</span>
                                 </div>
@@ -518,7 +522,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 5.1</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <span>2025-07</span>
                                 </div>
@@ -554,7 +558,7 @@
                                     </div>
                                     <h3 class="text-lg sm:text-xl font-semibold text-neutral-900 tracking-tight">量盾安全中心 5.0</h3>
                                 </div>
-                                <div class="text-sm text-neutral-400 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
+                                <div class="text-sm text-neutral-500 tabular-nums inline-flex items-center gap-1.5 flex-shrink-0 mt-1">
                                     <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
                                     <span>2025-04</span>
                                 </div>
@@ -608,7 +612,7 @@
     </main>
 
     <footer class="border-t border-neutral-200 bg-white">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-20 sm:pb-6">
             <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
                 <p class="text-center text-sm text-neutral-500">量盾安全软件 © 2026 版权所有</p>
                 <div class="flex items-center gap-4 text-sm text-neutral-500 flex-wrap justify-center">
@@ -685,6 +689,6 @@
             });
         }
     </script>
-    <script src="/assets/ui.js?v=6.5.0"></script>
+    <script src="/assets/ui.js?v=6.5.1"></script>
 </body>
 </html>

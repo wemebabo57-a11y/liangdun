@@ -305,3 +305,51 @@ img {
         animation-duration: 0.01ms !important;
     }
 }
+
+
+/* 顶部导航链接下划线与当前页高亮：各页内联样式会覆盖同名规则，此处补齐缺失页面（tools/404） */
+.link,
+.nav-link {
+    position: relative;
+    color: #525252;
+    transition: color 0.2s ease;
+}
+.link::after,
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1px;
+    background: currentColor;
+    transition: width 0.25s ease;
+}
+.link:hover,
+.nav-link:hover {
+    color: #171717;
+}
+.link:hover::after,
+.nav-link:hover::after,
+.nav-active::after {
+    width: 100% !important;
+}
+
+/* 导航当前页高亮（全站共用，避免各页重复定义后不一致） */
+.nav-active {
+  color: var(--ink, #171717) !important;
+  font-weight: 500;
+}
+
+/* 打印 / 导出 PDF：scroll-reveal 依赖 IntersectionObserver，打印时一律展开，避免整页空白 */
+@media print {
+  .scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .back-to-top,
+  .announcement-bar,
+  .mobile-menu {
+    display: none !important;
+  }
+}

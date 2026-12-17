@@ -526,19 +526,19 @@
                             <div class="icon-box w-11 h-11 rounded-lg flex items-center justify-center">
                                 <i data-lucide="stethoscope" class="w-5 h-5"></i>
                             </div>
-                            <span class="text-xs text-neutral-500 inline-flex items-center gap-1">
-                                <i data-lucide="clock" class="w-3 h-3"></i>
-                                即将开放
+                            <span class="text-xs text-neutral-900 inline-flex items-center gap-1 font-medium">
+                                <i data-lucide="shield-check" class="w-3 h-3"></i>
+                                已上线
                             </span>
                         </div>
                         <h3 class="text-lg font-semibold text-neutral-900 mb-1.5">量盾HIPS 专杀工具</h3>
                         <p class="text-sm text-neutral-500 leading-relaxed mb-5">
-                            针对顽固恶意软件的深度清理工具，结合 HIPS 行为分析与专杀规则，正在打磨中。
+                            针对顽固恶意软件的深度清理工具，结合 HIPS 行为分析与专杀规则，提供行为级主动防御。
                         </p>
-                        <button type="button" id="comingSoonBtn" class="btn-secondary w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium kbd-focus cursor-pointer">
-                            <i data-lucide="bell" class="w-4 h-4"></i>
-                            <span>敬请期待</span>
-                        </button>
+                        <a href="https://liangdundist.cn-nb2.rains3.com/liangdun-hips-0.1.0-setup.exe" rel="noopener" class="btn-primary w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium kbd-focus">
+                            <i data-lucide="download" class="w-4 h-4"></i>
+                            <span>下载量盾HIPS</span>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -772,11 +772,6 @@
         <i data-lucide="arrow-up" class="w-4 h-4"></i>
     </button>
 
-    <div class="toast" id="toast" role="status" aria-live="polite">
-        <i data-lucide="bell" class="w-4 h-4 flex-shrink-0"></i>
-        <span id="toastText">量盾HIPS 专杀工具即将开放，敬请期待</span>
-    </div>
-
     <script>
         /* 兜底：不支持 IntersectionObserver 的旧浏览器，内容直接显示，避免 scroll-reveal 元素一直透明 */
         if (!('IntersectionObserver' in window)) {
@@ -834,23 +829,7 @@
             });
         }
 
-        // Toast 提示（即将开放）
-        const toast = document.getElementById('toast');
-        const toastText = document.getElementById('toastText');
-        const comingSoonBtn = document.getElementById('comingSoonBtn');
-        let toastTimer = null;
-        function showToast(message) {
-            if (!toast) return;
-            if (toastText && message) toastText.textContent = message;
-            toast.classList.add('visible');
-            if (toastTimer) clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toast.classList.remove('visible'), 2600);
-        }
-        if (comingSoonBtn && toast) {
-            comingSoonBtn.addEventListener('click', () => {
-                showToast('量盾HIPS 专杀工具即将开放，敬请期待');
-            });
-        }
+        // toast 提示已移除（量盾HIPS 已上线，改为直接下载）
     </script>
 
 
